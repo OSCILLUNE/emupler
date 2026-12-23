@@ -50,7 +50,7 @@ For installation, controls and file types, start with the [user manual](MANUAL.m
 
 ## Downloads
 
-**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB or larger for a small library with saves; **1 GB recommended**, **64 GB or more** for large disc-image and media collections.
+**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB for older systems and saves; **1 GB+ recommended for CD-ROM games**, **64 GB+** for large disc-image and media collections.
 
 The release contains five original games: ArpeggiGator: The Swamp Sessions 1.3 (NES), SampleTERM: Hammer Repair (PlayStation), Magaretto: Encore Journey 10–25 (Super Nintendo), Magaretto Pocket (monochrome Game Boy), and HIT SPEED 5.19 (PlayStation, CHD).
 

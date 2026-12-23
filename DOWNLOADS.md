@@ -26,9 +26,9 @@ The installer is about 100 MB to download (104.1 MB ZIP). The complete package o
 | SD card capacity | Guidance |
 | --- | --- |
 | 256 MB | Theoretical installation minimum on an empty, compatible card; not tested at this capacity. Little space remains for saving. |
-| 512 MB | Practical minimum for saves and a small library; check actual free space. |
-| 1 GB or more | Recommended for normal use, extra games and recordings. |
-| 64 GB or more | Recommended for a large library of disc images, music and video. |
+| 512 MB | Practical for older systems and saves; check actual free space. |
+| 1 GB+ | Recommended for CD-ROM games; allow extra space for disc images, saves and recordings. |
+| 64 GB+ | Recommended for a large library of disc images, music and video. |
 
 Installation was tested on a formatted 4 GB exFAT card. Use a card and filesystem supported by your MPC Sample. Capacity alone does not establish hardware compatibility. Leave at least 64 MB of usable free space for saves and working files when possible; large libraries and recordings require more.
 

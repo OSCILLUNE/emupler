@@ -10,7 +10,7 @@ Release assets and exact download/source checksums are listed in [Downloads](DOW
 - Mega Drive is rated Good; some games behave differently. Sega CD is rated Depends.
 - Player and Studio remain included for supported files and game-audio routes. The test package includes updated credits and source/relink documentation for the shared executable.
 
-**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB or larger for a small library with saves; **1 GB recommended**, **64 GB or more** for large disc-image and media collections.
+**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB for older systems and saves; **1 GB+ recommended for CD-ROM games**, **64 GB+** for large disc-image and media collections.
 
 ## Release build 0.2.0.69
 

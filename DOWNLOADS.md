@@ -4,10 +4,10 @@
 
 | File | Size | Description |
 | --- | ---: | --- |
-| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1 MB | SD card installation package |
-| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3 MB | Matching runtime source, notices and rebuild/relink instructions |
-| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7 KB | Bundled game-image hashes and third-party notices |
-| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286 B | SHA-256 checksums for all three ZIPs |
+| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1&nbsp;MB | SD card installation package |
+| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3&nbsp;MB | Matching runtime source, notices and rebuild/relink instructions |
+| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7&nbsp;KB | Bundled game-image hashes and third-party notices |
+| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286&nbsp;B | SHA-256 checksums for all three ZIPs |
 
 The matching runtime source archive contains SOURCE-INDEX.md, BINARY-SOURCE-MAP.tsv and SOURCE-INPUTS.tsv, with the exact notices and instructions for rebuilding the application and relinking the Studio/Player media library.
 

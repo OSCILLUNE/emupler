@@ -16,7 +16,9 @@
 
 [What it does](#what-it-does) · [Installation](MANUAL.md#prepare-the-sd-card) · [Watch demos](#latest-videos) · [Write to OSCILLUNE](#write-to-oscillune)
 
-**Support EMUPLER:** [Ko-fi](https://ko-fi.com/oscillune) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE)
+**Support EMUPLER**
+
+<a href="https://ko-fi.com/oscillune"><img src="media/support-kofi.svg" alt="Support on Ko-fi" width="150" height="36"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/OSCILLUNE"><img src="media/support-github.svg" alt="GitHub Sponsors" width="176" height="36"></a>
 
 </div>
 
@@ -58,10 +60,10 @@ The download is internal build 0.2.0.69. See the [final .69 physical and VM chec
 
 | File | Size | Description |
 | --- | ---: | --- |
-| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1 MB | SD card installation package |
-| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3 MB | Matching runtime source, notices and rebuild/relink instructions |
-| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7 KB | Bundled game-image hashes and third-party notices |
-| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286 B | SHA-256 checksums for all three ZIPs |
+| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1&nbsp;MB | SD card installation package |
+| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3&nbsp;MB | Matching runtime source, notices and rebuild/relink instructions |
+| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7&nbsp;KB | Bundled game-image hashes and third-party notices |
+| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286&nbsp;B | SHA-256 checksums for all three ZIPs |
 
 Download links work when v0.2.0 is published. Read [verification and SHA-256 checksums](DOWNLOADS.md#verify-the-download-before-installing) before installing.
 

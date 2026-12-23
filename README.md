@@ -73,10 +73,10 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 
 ## Also by OSCILLUNE
 
-<table align="center">
+<table>
 <tr>
-<td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="139" alt="SampleTERM"></a></td>
-<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="139" alt="HIT SPEED"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="180" alt="SampleTERM"></a></td>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="180" alt="HIT SPEED"></a></td>
 </tr>
 <tr>
 <td align="center">A real Bash shell and on-device SampleCHECK diagnostics for the AKAI MPC Sample.</td>
@@ -92,10 +92,10 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 </tr>
 </table>
 
-<table align="center">
+<table>
 <tr>
-<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="139" alt="Antonio"></a></td>
-<td align="center" width="50%"><a href="https://oscillune.github.io/ArpeggiGator/"><img src="https://raw.githubusercontent.com/OSCILLUNE/ArpeggiGator/main/assets/readme-user-banner.webp" height="139" alt="ArpeggiGator"></a></td>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="180" alt="Antonio"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/ArpeggiGator/"><img src="https://raw.githubusercontent.com/OSCILLUNE/ArpeggiGator/main/assets/readme-user-banner.webp" height="180" alt="ArpeggiGator"></a></td>
 </tr>
 <tr>
 <td align="center">One SD card. Pick which installed mod starts on your AKAI MPC Sample, or return to the original interface.</td>

@@ -12,7 +12,7 @@
 
 **0.2.0 · AKAI MPC Sample firmware 1.4.0.8 tested**
 
-**[EMUPLER website](https://oscillune.github.io/emupler/)**
+<a href="https://oscillune.github.io/emupler/"><img src="media/emupler-web.svg" alt="EMUPLER WEB" width="150" height="36"></a>
 
 [User manual](MANUAL.md) · [Downloads](#downloads) · [Licenses and notices](LICENSES.md) · [0.2.0 release notes](RELEASE-NOTES-0.2.0.md)
 

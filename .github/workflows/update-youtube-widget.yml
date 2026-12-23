@@ -1,0 +1,57 @@
+name: Update YouTube widget
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: osc-youtube-widget
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch && vars.OSCILLUNE_YOUTUBE_REFRESH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.widget.outputs.changed }}
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0, pinned as in SampleTERM
+      - name: Fetch OSCILLUNE uploads and update only the widget
+        id: widget
+        env:
+          SITE_DIR: ${{ vars.EMUPLER_PAGES_DIR || 'docs' }}
+          TARGET_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          case "$SITE_DIR" in .|docs) ;; *) echo "Invalid Pages source"; exit 1 ;; esac
+          readme=(); if [ -f README.md ] && grep -q "YT-WIDGET:START" README.md; then readme=(--readme README.md); fi
+          for attempt in 1 2 3; do
+            if python3 scripts/update-youtube-widget.py --site "$SITE_DIR" "${readme[@]}"; then break; fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep 10
+          done
+          git add -A -- "$SITE_DIR/index.html" "$SITE_DIR/assets/youtube"
+          if [ "${#readme[@]}" -ne 0 ]; then git add -- README.md; fi
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo changed=false >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: refresh OSCILLUNE videos'
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+          echo changed=true >> "$GITHUB_OUTPUT"
+  rebuild-pages:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+    steps:
+      - name: Request rebuild for branch-published Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status

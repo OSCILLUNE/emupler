@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User manual · EMUPLER</title>
+<meta name="description" content="Retro game emulation on the AKAI MPC Sample. Explore supported systems, pad controls and game audio sampling with EMUPLER.">
+<meta name="theme-color" content="#0c0a19">
+<link rel="icon" href="assets/emu.svg" type="image/svg+xml">
+<link rel="stylesheet" href="main.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><header class="topbar"><div class="wrap bar">
+<a class="logo" href="index.html"><img width="52" height="49" src="assets/emu.svg" alt=""><img width="126" height="18" src="assets/word.svg" alt="EMUPLER"></a>
+<nav id="menu" aria-label="Main"><a href="index.html#top">Overview</a><a href="index.html#play">Play</a><a href="index.html#systems">Systems</a><a href="index.html#controls">Controls</a><a href="index.html#studio">Studio</a>
+<a class="mobile-link" href="index.html#release">Downloads</a></nav>
+<a class="guide" href="manual.html"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-2v15q6-1 10 2 4-3 10-2V4c-4 0-7 0-10 2v15"/></svg>User manual</a>
+<button id="menu-btn" class="i-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg></button>
+</div></header><main id="main" class="wrap docs"><aside><nav aria-label="Documentation"><a href="manual.html" aria-current="page">User manual</a><a class="toc2" href="#prepare-the-sd-card">Prepare the SD card</a><a class="toc2" href="#does-not-start">EMUPLER does not start</a><a class="toc2" href="#navigate">Navigate</a><a class="toc2" href="#game-folders-and-firmware">Game folders and firmware</a><a class="toc3" href="#disks-and-save-states">Disks and save states</a><a class="toc2" href="#player-and-studio">Player and Studio</a><a class="toc3" href="#player-watch-or-listen">Player: watch or listen</a><a class="toc3" href="#studio-record-listen-and-trim">Studio: record, listen and trim</a><a class="toc2" href="#performance">Performance</a><a href="availability.html" >Availability</a><a href="notes.html" >Release notes</a><a href="licenses.html" >Licenses & notices</a></nav></aside><article><div class="eyebrow"><b class="bars"></b>Release 0.2.0</div><h1>EMUPLER 0.2.0 manual</h1>
+<h2 id="sd-card-capacity-and-save-states">SD card capacity and save states</h2><p>Save states created in earlier private builds may not be recognized for Atari XL/XE, MSX1 or MSX2 because this release normalizes non-executable debug metadata for those cores. The old files are not deleted; cartridge saves and normal gameplay are unaffected.</p>
+<p>The installer is about 100 MB to download (104.1 MB ZIP). The complete package occupies about 208 MB after extraction (about 213 MB allowing for typical 32 KiB allocation units). The EMUPLER application, runtime and documentation without the five games occupy about 144 MB. HIT SPEED is a 59.3 MB CHD; deleting only that optional ROM leaves about 148.2 MB. If you do not want any bundled games, the bundled game images total about 63.5 MB. Do not remove runtime files, notices or your existing MPC-Sample folder.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Storage guidance"><table><thead><tr><th>SD card capacity</th><th>Guidance</th></tr></thead><tbody><tr><td>256 MB</td><td>Theoretical installation minimum; not tested at this capacity. Little space for saves.</td></tr><tr><td>512 MB</td><td>Practical minimum for small libraries and saves.</td></tr><tr><td>1 GB or more</td><td>Recommended for normal use.</td></tr><tr><td>64 GB or more</td><td>Recommended for large disc-image and media collections.</td></tr></tbody></table></div>
+<p>Installation was tested on a formatted 4 GB exFAT card. Use a card and filesystem supported by your MPC Sample. Capacity alone does not establish hardware compatibility. Leave at least 64 MB of usable free space for saves and working files when possible; large libraries and recordings require more.</p>
+<h3>Save-state space</h3>
+<p>Save states are stored separately from ROMs in emupler/state-s/. Supported games have four slots; sizes depend on the emulator core and game. Examples are approximate decimal KB/MB, based on the pinned core&#x27;s fixed state payload or existing QA measurements:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Storage guidance"><table><thead><tr><th>System / example</th><th>Approx. per slot</th><th>Four slots</th></tr></thead><tbody><tr><td>NES — 240p Test Mini</td><td>22 KB</td><td>88 KB</td></tr><tr><td>GB/GBC — 240p Test Mini / Big2Small</td><td>203 KB</td><td>0.81 MB</td></tr><tr><td>Sega CD — tested CUE/ISO</td><td>1.05 MB</td><td>4.28 MB</td></tr><tr><td>PlayStation — HIT SPEED / SampleTERM</td><td>4.46 MB</td><td>17.83 MB</td></tr></tbody></table></div>
+<p>The PlayStation sizes follow the fixed PCSX-ReARMed serialization size, not a measurement from every game. SNES (including Magaretto), GBA, and other supported systems can have variable state sizes; no universal per-title size is promised. EMUPLER&#x27;s save-store accepts payloads up to 32 MiB per slot (plus a small header) and writes a temporary replacement before overwriting an occupied slot. Four maximum-sized slots can consume roughly 134 MB per game, and replacing one can temporarily require another 34 MB. The limit is a ceiling, not a typical save size. In-game saves, additional ROMs, audio/video files and Studio recordings take extra space. Not every system supports save states.</p>
+<h2 id="prepare-the-sd-card">Prepare the SD card</h2>
+<ol>
+<li>Confirm that your unit is an AKAI MPC Sample on firmware <strong>1.4.0.8</strong>. Hardware testing for this 0.2.0 release series used stock <strong>1.4.0.8</strong>; other firmware versions are unverified. Download the release archive from <a href="availability.html">Downloads</a>, verify its SHA-256 and follow its bundled installation instructions.</li>
+<li>With the MPC off, back up the entire SD card to your computer. Keep a separate copy of your MPC Sample projects (including the card’s MPC-Sample folder if present), personal samples and recordings, and game saves. Back up and move any existing autorun files or folder out of the way. Do not merge autorun setups or mix builds. An older build can leave stray files; start with a separate backed-up card or follow the approved update procedure instead of copying on top. If you need to revert, power off, return the card to your computer and restore the backed-up autorun files and matching installation together. Do not mix the restored files with a newer installation. An SD-card rollback does not require reinstalling firmware.</li>
+<li>Extract the approved archive, keeping its layout. At the root of the card, <code>autorun.sh</code> and the <code>emupler/</code> folder sit next to each other; do not place them inside another folder. Leave the packaged runtime and checksum files intact. Game folders go under <code>emupler/roms/</code> and BIOS files under <code>emupler/system/</code>, not a <code>bios/</code> subfolder. Create the listed media folders as needed. Do not install anything into the MPC’s internal system or bypass checks.</li>
+<li>Copy only files you are authorized to use. Extract game archives before copying. Keep CUE files and every track they reference together, matching the names in the CUE exactly. Eject the card from your computer before removing it.</li>
+<li>To leave a game, press <strong>B3</strong> twice. Back at Home, hold <strong>Shift</strong> and press <strong>B3</strong> twice to close EMUPLER. Stop playback/recording and wait for any save, trim or file operation to finish first. Turn the MPC off before removing the card. Do not pull it to escape a freeze.</li>
+</ol>
+<h2 id="does-not-start">EMUPLER does not start</h2><ol><li>Power the MPC off before removing the card. Do not reformat the card or reinstall firmware to diagnose an SD-card launch issue.</li><li>On your computer, verify the ZIP SHA-256 from Downloads and compare the extracted card layout. At the root, autorun.sh must sit beside emupler/. Avoid extra folder nesting and mixed autorun files. Use the packaged checksums to check the extracted files.</li><li>If it still does not start, power off and restore your known-good autorun files together with their matching installation from the backup. Eject the card safely before trying again.</li></ol>
+<h2 id="navigate">Navigate</h2>
+<ul>
+<li>Turn <strong>DATA</strong> to browse; press <strong>DATA</strong> to open or launch. On Home, <strong>B3</strong> opens Settings, labeled <strong>Preferences</strong> on screen. <strong>K3</strong> changes the color theme where shown. <strong>STOP</strong> or <strong>B3</strong> goes back where the footer says <strong>STOP/B3: BACK</strong>; follow <strong>STOP</strong> where B3 is not offered.</li>
+<li>Use <strong>Settings → Manual</strong> for <strong>Navigation Controls</strong>, <strong>Game Controls</strong>, <strong>Emulation Info</strong>, <strong>Player / Studio</strong> and <strong>About</strong>. Home and the game library show the public version <strong>0.2.0</strong>. About shows the full build identifier; include that identifier when reporting a problem.</li>
+<li><strong>− / +</strong> changes pages in Interface, BIOS, System Info, Navigation Controls, the Emulation Info list and Player / Studio as indicated. Inside an Emulation Info detail, <strong>− / +</strong> changes system; <strong>DATA</strong> changes pages for that system where available. <strong>Settings → BIOS</strong> checks files; where <strong>DATA PRESS: REFRESH</strong> is offered, press <strong>DATA</strong> to refresh. Detection does not verify ownership or guarantee that the image is correct.</li>
+</ul>
+<h2 id="game-folders-and-firmware">Game folders and firmware</h2>
+<p>Paths in the table are relative to <code>emupler/roms/</code>. BIOS filenames are relative to <code>emupler/system/</code>; preserve the spelling and case shown. These are routes present in the release, not a title-by-title compatibility promise or release clearance. A supported extension does not guarantee every title works.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Game folder</th>
+<th>Accepted media and firmware</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>NES</td>
+<td><code>nes</code></td>
+<td><code>.nes</code>; no external BIOS.</td>
+</tr>
+<tr>
+<td>Super Nintendo</td>
+<td><code>snes</code></td>
+<td><code>.sfc</code>, <code>.smc</code>; no external BIOS.</td>
+</tr>
+<tr>
+<td>Game Boy / Color; Game Boy Advance</td>
+<td><code>gb</code>; <code>gba</code></td>
+<td><code>.gb</code>, <code>.gbc</code>; <code>.gba</code> respectively. No external BIOS.</td>
+</tr>
+<tr>
+<td>PlayStation</td>
+<td><code>psx</code></td>
+<td>Supported <code>.chd</code>, single- or multi-track <code>.cue</code> with local BINARY data/audio tracks, or standalone single-track <code>.iso</code>, <code>.bin</code> or <code>.img</code>; built-in HLE, no external BIOS required. For PlayStation CUE images, choose the CUE file and keep its local BINARY data/audio tracks beside it. Audio tracks must be raw BINARY sector data; WAV/MP3 tracks and nested paths are not supported. B1 opens Save / Load State on eligible launches.</td>
+</tr>
+<tr>
+<td>Atari 2600 / 5200 / 7800</td>
+<td><code>atari/2600</code>, <code>atari/5200</code>, <code>atari/7800</code></td>
+<td>2600: <code>.a26</code>, <code>.bin</code>, <code>.rom</code>; 5200: <code>.a52</code>, <code>.bin</code>; 7800: <code>.a78</code>, <code>.bin</code>. Put ambiguous files in the exact system folder. 5200 uses a built-in replacement; 2600/7800 do not require external BIOS.</td>
+</tr>
+<tr>
+<td>Atari XL/XE (Atari800)</td>
+<td><code>atari/xl-xe</code></td>
+<td><code>.atr</code>, <code>.xex</code>, <code>.car</code>; uses built-in Altirra replacement firmware. No original BIOS required.</td>
+</tr>
+<tr>
+<td>Master System / SG-1000 / Game Gear</td>
+<td><code>sms</code>, <code>sms/sg1000</code>, <code>gamegear</code></td>
+<td><code>.sms</code>, <code>.sg</code>, <code>.gg</code> respectively; no external BIOS.</td>
+</tr>
+<tr>
+<td>Mega Drive / Genesis</td>
+<td><code>md</code></td>
+<td><code>.md</code>, <code>.gen</code>, <code>.bin</code>, <code>.smd</code>; no external BIOS.</td>
+</tr>
+<tr>
+<td>Sega CD</td>
+<td><code>md/segacd</code></td>
+<td>Supported <code>.chd</code>. 2048-byte-sector <code>.iso</code> and standard local <code>.cue</code> + <code>.bin</code> passed native tests; the owner also verified Save / Load on one Sega CD title in .67. Choose CUE when supplied, and use B1 for save/load on eligible launches. Supply a matching regional BIOS as <code>bios_CD_U.bin</code>, <code>bios_CD_E.bin</code> or <code>bios_CD_J.bin</code>.</td>
+</tr>
+<tr>
+<td>Sega 32X</td>
+<td><code>md/32x</code></td>
+<td><code>.32x</code>; supply <code>32X_M_BIOS.bin</code> and <code>32X_S_BIOS.bin</code>; <code>32X_G_BIOS.bin</code> is optional.</td>
+</tr>
+<tr>
+<td>Commodore 64</td>
+<td><code>c64</code></td>
+<td><code>.crt</code>, <code>.prg</code>, supported <code>.d64</code> or <code>.m3u</code>; built-in replacement ROMs, optional drive ROM below.</td>
+</tr>
+<tr>
+<td>Amiga A500 / CD32</td>
+<td><code>amiga</code>, <code>amigacd32</code></td>
+<td>A500: <code>.adf</code> and <code>kick34005.A500</code>. CD32: supported <code>.chd</code> or <code>.cue</code> + its referenced <code>.bin</code>, with both <code>kick40060.CD32</code> and <code>kick40060.CD32.ext</code>.</td>
+</tr>
+<tr>
+<td>MSX</td>
+<td><code>msx</code>, <code>msx/MSX1</code>, <code>msx/MSX2</code></td>
+<td>Unbanked 16 or 32 KiB <code>.rom</code>. Flat files use MSX1; MSX2 uses the MSX2+ route. Replacement C-BIOS images included; no external BIOS required. Disks and tapes are unsupported.</td>
+</tr>
+<tr>
+<td>PC Engine / PC Engine CD</td>
+<td><code>pce</code>, <code>pce/CD</code></td>
+<td><code>.pce</code> cartridges do not require a BIOS. CD uses a <code>.cue</code> with its original local tracks and your own <code>syscard3.pce</code> (256 KiB); no CD CHD.</td>
+</tr>
+<tr>
+<td>Neo Geo Pocket / Color</td>
+<td><code>ngp</code></td>
+<td><code>.ngp</code>, <code>.ngc</code>, <code>.ngpc</code>, <code>.npc</code>; no external BIOS.</td>
+</tr>
+</tbody></table></div>
+<p>Gearsystem uses its normal cartridge detection without the previously bundled title-specific override database. Some releases may need a different timing or mapper and are not guaranteed. On Sega 8-bit systems, Pad 3 and Pad 4 are console buttons 1 and 2; SAMPLE SELECT is reset. TAP TEMPO sends Pause on Master System and Start on Game Gear.</p>
+<p>Master System and Game Gear are rated Depends. SG-1000 is rated Good. These are practical guides, not guarantees: Micro Machines (Master System) and The Majors – Pro Baseball (Game Gear) did not start in physical MPC testing, while the tested SG-1000 title Safari Hunting ran.</p>
+<p>In Emulation Info, <strong>Mega Drive</strong> is Good, <strong>Sega CD</strong> is Depends, and <strong>32X</strong> and <strong>Amiga CD32</strong> are Weak. These are practical guidance, not guarantees. Results vary by title. NES uses the region and hardware information in the ROM header when no external database is supplied. Some copies may run at a different speed or fail to start if the header is incorrect. In earlier .58 hardware testing, Dynamite Headdy and Dune: The Battle for Arrakis ran, while Vectorman showed a black screen after its main menu. The same Mega Drive core is used in this 0.2.0 candidate.</p>
+<p>In gameplay, <strong>NOTE REPEAT</strong> = L and <strong>STOP</strong> = R on SNES, Game Boy Advance and CD32. On PlayStation, NOTE REPEAT / STOP = L1 / R1 and ERASE / PLAY = L2 / R2. Outside gameplay, STOP keeps its normal menu or tool behavior. The owner confirmed L/R on physical MPC Sample in SNES and Game Boy Advance titles. The PSX and CD32 mappings are documented, not a new shoulder-button hardware test for those systems.</p><p>Magaretto Pocket uses a logo-free DMG cartridge with a GBX footer and mGBA high-level boot emulation. No Nintendo BIOS is supplied or required for this bundled game; original Game Boy hardware boot is not claimed.</p><h3 id="disks-and-save-states">Disks and save states</h3>
+<ul>
+<li><strong>PlayStation:</strong> Use B1 for Save / Load State. The supported CUE subset includes single-file or multi-track sheets with local raw BINARY data/audio tracks. Select the CUE itself; WAV/MP3 track files, absolute paths and nested paths are not supported. On physical MPC Sample (build .67), the owner confirmed Crash Team Racing save/load. That check does not cover every disc layout. Keep the CUE and its tracks together. Changes to image or tracks may make states incompatible.</li>
+<li><strong>Sega CD:</strong> On physical MPC Sample (build .67), the owner confirmed Sega CD save/load on a tested title. Lords of Thunder stopped after the logo; Sega CD remains Depends. Mixed-track CUE passed parser testing only.</li>
+<li><strong>C64:</strong> press <strong>DATA</strong> for standard launch. With a supported D64 selected, <strong>Shift + DATA</strong> forces the PRG path: it extracts and launches the disk’s single closed PRG, even if the optional drive ROM is present. It does not apply to M3U playlists. It does not keep the disk available to the program. Full read-only drive behavior requires an authorized <code>dos1541ii-251968-03.bin</code> (16 KiB); that ROM is not included. With a supported M3U disk set, turn <strong>K1</strong> to select a disk and wait two seconds for insertion; use <strong>− / +</strong> for disk selection where indicated.</li>
+<li><strong>Amiga:</strong> the required matching firmware above is user-supplied. Either CD32 firmware file missing prevents launch. With a single A500 ADF, <strong>B1</strong> opens <strong>Save / Load State</strong>. The disk stays read-only. Multidisk ADF and CD32 do not support save states. On CD32, B1 shows <strong>AMIGA CD32: SAVE STATES NOT SUPPORTED</strong>. No Kickstart, WHDLoad data, or AmigaVision content is bundled.</li>
+<li><strong>Save safely:</strong> on supported systems use an empty slot first, and back up your card’s <code>emupler/state-s/</code> before updates. Do not assume a state will load with another core, another build, or another copy of a game. <strong>MSX2+</strong> supports save states on the supported cartridge route; <strong>MSX1</strong> does not. Save and load worked in earlier hardware testing, not in every title or in a new title-by-title pass on this candidate. If a game does not offer a save action, do not force one.</li>
+</ul>
+<h2 id="player-and-studio">Player and Studio</h2>
+<p>In Player or Studio, press <strong>SHIFT+B1</strong> for About and FFmpeg credits. Press <strong>STOP</strong> to close About.</p>
+<h3 id="player-watch-or-listen">Player: watch or listen</h3>
+<ol>
+<li>Put your authorized media in <code>emupler/player/</code> (or <code>emupler/cinema/</code>). For optional video subtitles, put a same-name <code>.srt</code> beside the video, for example <code>clip.mp4</code> and <code>clip.srt</code>.</li>
+<li>From Home choose <strong>Player</strong>, turn <strong>DATA</strong> to select a file and open it. During playback press <strong>PLAY</strong> or <strong>DATA</strong> to start/pause, <strong>STOP</strong> to rewind, and <strong>B3</strong> to go back. <strong>K1</strong> seeks; <strong>K2</strong> controls brightness and <strong>K3</strong> changes theme. In video, <strong>B1</strong> toggles subtitles and <strong>B2</strong> changes the screen mode; in audio, <strong>B2</strong> changes the visualizer.</li>
+<li>Start with lightweight MP4/H.264 + AAC or MP3 video, or audio in MP3, FLAC, WAV, Ogg, Opus or M4A. The on-device manual also lists AVI, MOV, WebM and RGB565 video, with supported MPEG-4 and VP8/VP9 examples. Containers alone do not guarantee playback. HEVC and high-resolution files are not guaranteed; use a short test clip first.</li>
+</ol>
+<h3 id="studio-record-listen-and-trim">Studio: record, listen and trim</h3>
+<ol>
+<li>On a supported game route where <strong>SAMPLE</strong> is offered for recording, press it to start and again to stop. Finish recording before leaving the game. Studio reads WAV recordings from <code>emupler/recordings/</code>. Recording is not offered for every game or system.</li>
+<li>From Home choose <strong>Studio</strong>. Turn <strong>DATA</strong> to select a recording; press <strong>DATA</strong> to open it or <strong>PLAY</strong> to start. At playback, <strong>STOP</strong> stops without rewinding; <strong>B3</strong> returns to the list.</li>
+<li>Seek to the cut point with <strong>K1</strong>, press <strong>B2: TRIM</strong>, then turn <strong>DATA</strong> to pick <strong>KEEP BEFORE PLAYHEAD</strong> or <strong>KEEP AFTER PLAYHEAD</strong>. Press <strong>DATA</strong> to continue. Use <strong>PLAY</strong> to preview at <strong>SAVE TRIM</strong>. Choose <strong>SAVE COPY</strong> to keep the original. <strong>OVERWRITE ORIGINAL</strong> needs a separate <strong>REPLACE</strong> confirmation; use it only if you have a backup and intend to replace the original. Do not remove the SD card while a write is in progress.</li>
+</ol>
+<h2 id="performance">Performance</h2>
+<p><strong>Settings → Performance</strong> offers <strong>CPU Profile</strong>, <strong>Audio Buffer</strong> and <strong>Load Experimental Cores During Boot</strong>. Start with the defaults and change one setting at a time when troubleshooting.</p>
+<a class="textlink" href="index.html"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v2h2v3h1v9h-5v-2h-2v-2H8v2H6v2H1v-9h1V7h2zm2 3v2H4v2h2v2h2v-2h2v-2H8V8zm10 3h-2v2h2zm3-3h-2v2h2z" stroke="none" fill="currentColor" fill-rule="evenodd"/></svg> Back to EMUPLER</a></article></main><footer><div class="wrap"><div><a class="logo" href="index.html"><img width="52" height="49" src="assets/emu.svg" alt=""><img width="126" height="18" src="assets/word.svg" alt="EMUPLER"></a><p>Independent, unofficial project by OSCILLUNE. Use at your own risk. No commercial games or original console firmware are supplied.</p><nav class="footer-support" aria-label="Support OSCILLUNE"><a class="footer-support-link kofi" href="https://ko-fi.com/oscillune" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h14v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V5Zm14 2h2a3 3 0 0 1 0 6h-2M2 21h17"/><path d="m10 13-3-3a2 2 0 0 1 3-2 2 2 0 0 1 3 2Z" fill="currentColor" stroke="none"/></svg>Ko-fi</a><a class="footer-support-link sponsors" href="https://github.com/sponsors/OSCILLUNE" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20 4 12C-1 6 6 1 12 7c6-6 13-1 8 5Z"/></svg>GitHub Sponsors</a></nav></div>
+<div><a class="textlink" href="https://github.com/OSCILLUNE/emupler/issues/new?title=Message%20for%20OSCILLUNE" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.32-1.28-1.67-1.28-1.67-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.16 1.17a11 11 0 0 1 5.75 0c2.2-1.48 3.16-1.17 3.16-1.17.63 1.58.24 2.75.12 3.04.74.8 1.18 1.82 1.18 3.08 0 4.42-2.7 5.39-5.25 5.68.41.36.78 1.06.78 2.13v3.15c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/></svg> Write to OSCILLUNE <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><p>GitHub Issues are public after submission. Leave out private details, ROMs, BIOS files and credentials.</p></div></div></footer><script src="interface.js"></script></body></html>

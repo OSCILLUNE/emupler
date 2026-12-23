@@ -1,0 +1,70 @@
+<div align="center">
+
+<a href="https://oscillune.github.io/"><img src="media/oscillune-home.svg" alt="OSCILLUNE · Studio home" width="172" height="32"></a>
+
+<img src="media/emupler-catalog-cover.png" alt="EMUPLER: emulator inside sampler, with the emu in a red craft and the AKAI MPC Sample showing lit pads and an enlarged LCD" width="760">
+
+# EMUPLER
+
+**Retro game launcher and media tools for the AKAI MPC Sample.**
+
+`GAME LIBRARY` · `PLAYER` · `STUDIO` · `SD CARD`
+
+**0.2.0 · AKAI MPC Sample firmware 1.4.0.8 tested**
+
+[User manual](MANUAL.md) · [Downloads](#downloads) · [Licenses and notices](LICENSES.md) · [0.2.0 release notes](RELEASE-NOTES-0.2.0.md)
+
+[What it does](#what-it-does) · [Installation](MANUAL.md#prepare-the-sd-card) · [Watch demos](#latest-videos) · [Write to OSCILLUNE](#write-to-oscillune)
+
+**Support EMUPLER:** [Ko-fi](https://ko-fi.com/oscillune) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE)
+
+</div>
+
+<!-- YT-WIDGET:START -->
+## Latest videos
+
+[OSCILLUNE on YouTube](https://www.youtube.com/@oscillune) · Three latest public uploads.
+
+<table><tr>
+<td align="center"><a href="https://www.youtube.com/watch?v=h80p32ZJ7UU"><img src="https://i.ytimg.com/vi/h80p32ZJ7UU/hqdefault.jpg" alt="" width="180"><br><sub>ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=jVeKL_7nCDs"><img src="https://i.ytimg.com/vi/jVeKL_7nCDs/hqdefault.jpg" alt="" width="180"><br><sub>MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=Bq7ApBqtvuQ"><img src="https://i.ytimg.com/vi/Bq7ApBqtvuQ/hqdefault.jpg" alt="" width="180"><br><sub>AUTOKRATOR Takes Command | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
+</tr></table>
+<!-- YT-WIDGET:END -->
+
+## What it does
+
+Browse the systems listed in the [user manual](MANUAL.md) and launch your own authorized games, play local audio and video in Player, or record and trim supported game audio in Studio. The project is independent and unofficial.
+
+**Disc images:** PlayStation accepts CHD, supported multi-track CUE sheets referencing local BINARY data/audio tracks, and supported standalone single-track ISO, BIN or IMG. Sega CD accepts CHD, standard local CUE/BIN and 2048-byte-sector standalone ISO in the 0.2.0 release. On physical MPC Sample (build .67), the owner confirmed Crash Team Racing save/load. That check does not cover every disc layout. On physical MPC Sample (build .67), the owner confirmed Sega CD save/load on a tested title. Lords of Thunder stopped after the logo; Sega CD remains Depends. See the [disc and state notes](MANUAL.md#disks-and-save-states) for test scope.
+
+## Before you start
+
+**Firmware compatibility:** Hardware testing for this release series used a stock MPC Sample running firmware **1.4.0.8**. Other firmware versions are unverified. A listed system or file format does not guarantee every title works. Before installing, back up the entire SD card and move the existing autorun out of the way; do not merge installations. Follow the [SD card setup and safe exit instructions](MANUAL.md#prepare-the-sd-card). Home and the game library show **0.2.0**; About shows the full build identifier. Use EMUPLER at your own risk. No commercial games or original console firmware are supplied.
+
+**Shoulder buttons in play:** NOTE REPEAT is L and STOP is R on SNES, Game Boy Advance and Amiga CD32; on PlayStation these are L1 and R1. The owner confirmed L/R on physical MPC Sample in SNES and Game Boy Advance titles. The PSX and CD32 mappings are documented, not a new shoulder-button hardware test for those systems. Outside gameplay, follow the footer for STOP / Back. See the [complete game controls](MANUAL.md#shoulder-buttons-during-play).
+
+For installation, controls and file types, start with the [user manual](MANUAL.md). See [downloads](#downloads) for availability and [licenses](LICENSES.md) for how to find the applicable notices and matching source material.
+
+## Downloads
+
+**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB or larger for a small library with saves; **1 GB recommended**, **64 GB or more** for large disc-image and media collections.
+
+The release contains five original games: ArpeggiGator: The Swamp Sessions 1.3 (NES), SampleTERM: Hammer Repair (PlayStation), Magaretto: Encore Journey 10–25 (Super Nintendo), Magaretto Pocket (monochrome Game Boy), and HIT SPEED 5.19 (PlayStation, CHD).
+
+The download is internal build 0.2.0.69. See the [final .69 physical and VM checks](RELEASE-NOTES-0.2.0.md#release-build-02069). On a physical MPC Sample running stock firmware 1.4.0.8, the owner confirmed About 0.2.0.69, two-press B3 exit from SNES and Game Boy, HIT SPEED CHD save, reopen and load, and Shift+B3 return to stock. These focused checks do not certify every core, game or firmware version. The preceding build 0.2.0.68 fixed spurious B3 exit errors on affected cores and included the updated NES and new DMG homebrew. The owner accepted both games on physical MPC Sample and confirmed that the SNES B3 error no longer appeared. See the [0.2.0.68 QA scope](RELEASE-NOTES-0.2.0.md#private-build-02068-b3-exit-verification). The public label remains 0.2.0; About reports 0.2.0.69. The preceding .68 B3 and homebrew checks are historical.
+
+**[Download EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip)** · [Release page](https://github.com/OSCILLUNE/emupler/releases/tag/v0.2.0)
+
+| File | Size | Description |
+| --- | ---: | --- |
+| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1 MB | SD card installation package |
+| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3 MB | Matching runtime source, notices and rebuild/relink instructions |
+| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7 KB | Bundled game-image hashes and third-party notices |
+| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286 B | SHA-256 checksums for all three ZIPs |
+
+Download links work when v0.2.0 is published. Read [verification and SHA-256 checksums](DOWNLOADS.md#verify-the-download-before-installing) before installing.
+
+## Write to OSCILLUNE
+
+[Write to OSCILLUNE](https://github.com/OSCILLUNE/emupler/issues/new?title=Message%20for%20OSCILLUNE) on GitHub about EMUPLER. Your message is public after you submit it. Do not include private details, ROMs, BIOS files, or credentials.

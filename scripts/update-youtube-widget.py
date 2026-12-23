@@ -72,9 +72,9 @@ def readme_block(source, entries):
         cells.append(
             f'<td align="center"><a href="https://www.youtube.com/watch?v={vid}">'
             f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{escape(title, quote=True)}" width="180"></a><br>'
-            f'<sub>{escape(title)}</sub></td>'
+            f'<a href="https://www.youtube.com/watch?v={vid}">{escape(title)}</a></td>'
         )
-    block = "\n".join(["## Latest videos", "", "[OSCILLUNE on YouTube](https://www.youtube.com/@oscillune) · Three latest public uploads.", "", "<table><tr>", *cells, "</tr></table>"])
+    block = "\n".join(["## Latest videos", "", "[OSCILLUNE on YouTube](https://www.youtube.com/@oscillune) · Three latest public uploads:", "", "<table><tr>", *cells, "</tr></table>"])
     return head+START+"\n"+block+"\n"+END+foot
 
 def atomic_write(path, data):

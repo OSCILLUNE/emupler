@@ -634,3 +634,13 @@ tr:last-child td{border-bottom:none}
 
 .also>div:not(.os-youtube)>div{min-width:0;flex:1;display:flex;flex-direction:column}
 .also .os-project-links{margin-top:auto}
+@media (min-width: 1000px) and (max-width: 1350px){
+ .also .os-project-links{column-gap:8px}
+ .also .os-project-links .textlink{font-size:14px;gap:5px}
+ .also .os-project-links .textlink svg{width:15px}
+}
+@media (max-width: 600px){
+ .also .os-home-links{column-gap:8px}
+ .also .os-home-links .textlink{font-size:14px;gap:5px}
+ .also .os-home-links .textlink svg{width:15px}
+}

@@ -54,10 +54,10 @@ For installation, controls and file types, start with the [user manual](MANUAL.m
 <tr>
 <td align="center" width="33%"><img src="media/screenshots/01-home.webp" alt="Home menu" width="320"><br><sub>Home menu</sub></td>
 <td align="center" width="33%"><img src="media/screenshots/02-splash.webp" alt="Startup splash" width="320"><br><sub>Startup splash</sub></td>
-<td align="center" width="33%"><img src="media/screenshots/03-interface.webp" alt="Interface — Midnight Blue" width="320"><br><sub>Interface — Midnight Blue</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/04-playstation.webp" alt="PlayStation library — Mint" width="320"><br><sub>PlayStation library — Mint</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="media/screenshots/04-playstation.webp" alt="PlayStation library — Mint" width="320"><br><sub>PlayStation library — Mint</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/03-interface.webp" alt="Interface — Midnight Blue" width="320"><br><sub>Interface — Midnight Blue</sub></td>
 <td align="center" width="33%"><img src="media/screenshots/05-barefoot.webp" alt="HIT SPEED — Bombardino GT, beach course" width="320"><br><sub>HIT SPEED — Bombardino GT, beach course</sub></td>
 <td align="center" width="33%"><img src="media/screenshots/06-bios.webp" alt="BIOS status — Lime" width="320"><br><sub>BIOS status — Lime</sub></td>
 </tr>

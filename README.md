@@ -12,13 +12,11 @@
 
 **0.2.0 · AKAI MPC Sample firmware 1.4.0.8 tested**
 
-<a href="https://oscillune.github.io/emupler/"><img src="media/emupler-web.svg" alt="EMUPLER WEB" width="150" height="36"></a>
+<a href="https://oscillune.github.io/emupler/"><img src="media/emupler-web.svg" alt="EMUPLER WEB" width="150" height="36" align="middle"></a>
 
 [User manual](MANUAL.md) · [Downloads](#downloads) · [Licenses and notices](LICENSES.md) · [0.2.0 release notes](RELEASE-NOTES-0.2.0.md)
 
 [What it does](#what-it-does) · [Installation](MANUAL.md#prepare-the-sd-card) · [Watch demos](#latest-videos) · [Write to OSCILLUNE](#write-to-oscillune)
-
-**Support EMUPLER**
 
 <a href="https://ko-fi.com/oscillune"><img src="media/support-kofi.svg" alt="Support on Ko-fi" width="150" height="36"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/OSCILLUNE"><img src="media/support-github.svg" alt="GitHub Sponsors" width="176" height="36"></a>
 

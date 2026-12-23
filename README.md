@@ -2,7 +2,7 @@
 
 <a href="https://oscillune.github.io/"><img src="media/oscillune-home.svg" alt="OSCILLUNE · Studio home" width="172" height="32"></a>
 
-<img src="media/emupler-catalog-cover.png" alt="EMUPLER: emulator inside sampler, with the emu in a red craft and the AKAI MPC Sample showing lit pads and an enlarged LCD" width="760">
+<a href="https://oscillune.github.io/emupler/"><img src="media/emupler-catalog-cover.png" alt="EMUPLER: emulator inside sampler, with the emu in a red craft and the AKAI MPC Sample showing lit pads and an enlarged LCD" width="760"></a>
 
 # EMUPLER
 

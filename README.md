@@ -28,9 +28,9 @@
 [OSCILLUNE on YouTube](https://www.youtube.com/@oscillune) · Three latest public uploads.
 
 <table><tr>
-<td align="center"><a href="https://www.youtube.com/watch?v=h80p32ZJ7UU"><img src="https://i.ytimg.com/vi/h80p32ZJ7UU/hqdefault.jpg" alt="" width="180"><br><sub>ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=jVeKL_7nCDs"><img src="https://i.ytimg.com/vi/jVeKL_7nCDs/hqdefault.jpg" alt="" width="180"><br><sub>MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=Bq7ApBqtvuQ"><img src="https://i.ytimg.com/vi/Bq7ApBqtvuQ/hqdefault.jpg" alt="" width="180"><br><sub>AUTOKRATOR Takes Command | ArpeggiGator MOD Test on AKAI MPC Sample</sub></a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=h80p32ZJ7UU"><img src="https://i.ytimg.com/vi/h80p32ZJ7UU/hqdefault.jpg" alt="ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample" width="180"></a><br><sub>ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=jVeKL_7nCDs"><img src="https://i.ytimg.com/vi/jVeKL_7nCDs/hqdefault.jpg" alt="MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample" width="180"></a><br><sub>MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</sub></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=Bq7ApBqtvuQ"><img src="https://i.ytimg.com/vi/Bq7ApBqtvuQ/hqdefault.jpg" alt="AUTOKRATOR Takes Command | ArpeggiGator MOD Test on AKAI MPC Sample" width="180"></a><br><sub>AUTOKRATOR Takes Command | ArpeggiGator MOD Test on AKAI MPC Sample</sub></td>
 </tr></table>
 <!-- YT-WIDGET:END -->
 

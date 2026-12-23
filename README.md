@@ -48,6 +48,21 @@ Browse the systems listed in the [user manual](MANUAL.md) and launch your own au
 
 For installation, controls and file types, start with the [user manual](MANUAL.md). See [downloads](#downloads) for availability and [licenses](LICENSES.md) for how to find the applicable notices and matching source material.
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="media/screenshots/01-home.webp" alt="Home menu" width="320"><br><sub>Home menu</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/02-splash.webp" alt="Startup splash" width="320"><br><sub>Startup splash</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/03-interface.webp" alt="Interface — Midnight Blue" width="320"><br><sub>Interface — Midnight Blue</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="media/screenshots/04-playstation.webp" alt="PlayStation library — Mint" width="320"><br><sub>PlayStation library — Mint</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/05-barefoot.webp" alt="HIT SPEED — Bombardino GT, beach course" width="320"><br><sub>HIT SPEED — Bombardino GT, beach course</sub></td>
+<td align="center" width="33%"><img src="media/screenshots/06-bios.webp" alt="BIOS status — Lime" width="320"><br><sub>BIOS status — Lime</sub></td>
+</tr>
+</table>
+
 ## Downloads
 
 **SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB for older systems and saves; **1 GB+ recommended for CD-ROM games**, **64 GB+** for large disc-image and media collections.

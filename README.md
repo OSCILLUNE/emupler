@@ -4,7 +4,7 @@
 
 <img src="media/emupler-catalog-cover.png" alt="EMUPLER: emulator inside sampler, with the emu in a red craft and the AKAI MPC Sample showing lit pads and an enlarged LCD" width="760">
 
-# EMUPLER
+# <img src="media/emu-blue.svg" alt="EMU" width="75" height="36">PLER
 
 **Retro game launcher and media tools for the AKAI MPC Sample.**
 

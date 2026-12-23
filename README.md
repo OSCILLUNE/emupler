@@ -70,3 +70,43 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 ## Write to OSCILLUNE
 
 [Write to OSCILLUNE](https://github.com/OSCILLUNE/emupler/issues/new?title=Message%20for%20OSCILLUNE) on GitHub about EMUPLER. Your message is public after you submit it. Do not include private details, ROMs, BIOS files, or credentials.
+
+## Also by OSCILLUNE
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="180" alt="SampleTERM"></a></td>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="180" alt="HIT SPEED"></a></td>
+</tr>
+<tr>
+<td align="center">A real Bash shell and on-device SampleCHECK diagnostics for the AKAI MPC Sample.</td>
+<td align="center">An original PlayStation homebrew arcade racer with five courses, four drivers and an original soundtrack.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://oscillune.github.io/SampleTERM/">Website ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md">Downloads ↗</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/SampleTERM">GitHub ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/hit-speed">GitHub ↗</a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="180" alt="Antonio"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/ArpeggiGator/"><img src="https://raw.githubusercontent.com/OSCILLUNE/ArpeggiGator/main/assets/readme-user-banner.webp" height="180" alt="ArpeggiGator"></a></td>
+</tr>
+<tr>
+<td align="center">One SD card. Pick which installed mod starts on your AKAI MPC Sample, or return to the original interface.</td>
+<td align="center">Nine musical engines for the AKAI MPC Sample, from arpeggios to generative melodies.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0">Downloads ↗</a></td>
+<td align="center"><a href="https://oscillune.github.io/ArpeggiGator/">Website ↗</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/atb">GitHub ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/ArpeggiGator">GitHub ↗</a></td>
+</tr>
+</table>

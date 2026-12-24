@@ -28,9 +28,9 @@
 [OSCILLUNE on YouTube](https://www.youtube.com/@oscillune) · Three latest public uploads:
 
 <table><tr>
+<td align="center"><a href="https://www.youtube.com/watch?v=WyD1-zcimxU"><img src="https://i.ytimg.com/vi/WyD1-zcimxU/hqdefault.jpg" alt="Play Retro Games on Your AKAI MPC Sample with a Mod! | EMUPLER - PSX, SEGA, Nintendo Emulator" width="180"></a><br><a href="https://www.youtube.com/watch?v=WyD1-zcimxU">Play Retro Games on Your AKAI MPC Sample with a Mod! | EMUPLER - PSX, SEGA, Nintendo Emulator</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=yvymUBuT83M"><img src="https://i.ytimg.com/vi/yvymUBuT83M/hqdefault.jpg" alt="Now You can play RETRO GAMES on an MPC Sample! | EMUPLER Firmware Mod - PSX, SEGA, Nintendo Emulator" width="180"></a><br><a href="https://www.youtube.com/watch?v=yvymUBuT83M">Now You can play RETRO GAMES on an MPC Sample! | EMUPLER Firmware Mod - PSX, SEGA, Nintendo Emulator</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=h80p32ZJ7UU"><img src="https://i.ytimg.com/vi/h80p32ZJ7UU/hqdefault.jpg" alt="ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample" width="180"></a><br><a href="https://www.youtube.com/watch?v=h80p32ZJ7UU">ROTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=jVeKL_7nCDs"><img src="https://i.ytimg.com/vi/jVeKL_7nCDs/hqdefault.jpg" alt="MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample" width="180"></a><br><a href="https://www.youtube.com/watch?v=jVeKL_7nCDs">MUTATOR Live Jam | ArpeggiGator MOD Test on AKAI MPC Sample</a></td>
 </tr></table>
 <!-- YT-WIDGET:END -->
 

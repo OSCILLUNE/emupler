@@ -91,7 +91,7 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 <table>
 <tr>
 <td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="180" alt="SampleTERM"></a></td>
-<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="180" alt="HIT SPEED"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/hit-speed/"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="180" alt="HIT SPEED"></a></td>
 </tr>
 <tr>
 <td align="center">A real Bash shell and on-device SampleCHECK diagnostics for the AKAI MPC Sample.</td>
@@ -99,7 +99,7 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 </tr>
 <tr>
 <td align="center"><a href="https://oscillune.github.io/SampleTERM/">Website ↗</a></td>
-<td align="center"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md">Downloads ↗</a></td>
+<td align="center"><a href="https://oscillune.github.io/hit-speed/">Website ↗</a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/OSCILLUNE/SampleTERM">GitHub ↗</a></td>

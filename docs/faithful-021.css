@@ -1,0 +1,84 @@
+
+/* 0.2.1 required deltas only; base layout and design remain in the verified main.css. */
+/* Four coherent original-style actions, paired equally without adding a hero section. */
+.hero .lead .cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,410px);gap:14px 16px}
+.hero .lead .cta .button{width:100%;height:54px;min-height:54px;font-size:15px;line-height:1.2;padding:0 12px;gap:8px;white-space:normal;text-align:center;justify-content:center}
+.hero .lead .cta .button svg{width:20px;height:20px;flex:none}
+.hero .lead .cta .button.outline{color:#fff4fb}
+.hero .lead .cta .button.outline:visited{color:#fff4fb}
+.hero .lead .cta .button.primary,.hero .lead .cta .button.primary:visited,#release .intro .button.primary,#release .intro .button.primary:visited{color:#211126!important}
+.hero .lead .cta .button.primary:hover,#release .intro .button.primary:hover{color:#211126!important;background:#ffad67}
+.hero .lead .cta .button.primary:active,#release .intro .button.primary:active{color:#211126!important;background:#ff984f}
+.hero .lead .cta .button.outline:hover{color:#fff;background:#30253e}
+.hero .lead .cta .button.outline:active{color:#fff;background:#40334e}
+.button:focus-visible,#release .textlink:focus-visible,.rail a:focus-visible{outline:2px solid #8eebde;outline-offset:3px}
+@media(max-width:830px){.hero .lead .cta{margin-inline:auto;gap:12px}.hero .lead .cta .button{height:48px;min-height:48px;font-size:14px;padding-inline:9px}}
+@media(max-width:400px){.hero .lead .cta{gap:10px}.hero .lead .cta .button{font-size:13px;padding:0 8px;gap:7px}.hero .lead .cta .button svg{width:18px;height:18px}}
+/* One additional icon in the original rail. Preserve desktop card sizing and full mobile visibility. */
+.rail>div{grid-template-columns:repeat(8,minmax(0,1fr))}
+@media(max-width:830px){.rail>div{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#systems .intro a,#result article p a{color:var(--warm);text-decoration:underline;text-underline-offset:.2em}
+#result .release-new{font-size:13px;color:#a8e8d8}
+#result .release-new a{color:#a8e8d8}
+#release .intro .button.primary{width:100%;border:0}
+#release .release-inner>div:nth-child(2) .textlink svg{flex:0 0 20px;width:20px;margin-left:auto}
+#release .release-inner>div:nth-child(2) .textlink{gap:14px;min-width:0;white-space:normal}
+#release .release-inner>div:first-child>p>a:not(.button){padding:0;width:auto;border:0;font-size:inherit;color:var(--warm);text-decoration:underline;text-underline-offset:.2em}
+/* Keep original two-column footer, less empty vertical space. */
+footer{padding:24px 0}
+footer .wrap{gap:4%}
+footer .footer-support{margin-top:9px;gap:8px 18px}
+footer .footer-support-link{padding:4px 0}
+footer p{margin:8px 0 0}
+footer .logo img:first-child{width:40px;height:auto}
+footer .logo img:last-child{width:116px;height:auto}
+@media(min-width:641px) and (max-width:745px){footer .wrap{flex-direction:row;align-items:flex-start}}
+@media(max-width:640px){footer{padding:20px 0}footer .wrap{gap:16px}}
+/* Restored original document shell; only necessary body wrapping, brand nav and screenshots. */
+.docs>article{min-width:0;overflow-wrap:anywhere}
+.docs article pre{max-width:100%;overflow-x:auto;white-space:pre}
+.docs article pre code{white-space:pre}
+.docs .table-wrap{max-width:100%;overflow-x:auto}
+.docs .release-shots{display:flex;flex-wrap:wrap;gap:16px}
+.docs .release-shots figure{margin:0}
+.docs .release-shots img{display:block;width:240px;max-width:100%;height:auto;image-rendering:pixelated}
+.docs .release-shots figcaption{font-size:13px;color:#c3bdd5}
+@media(max-width:440px){.topbar>.bar{gap:6px}.topbar .guide{display:none}.topbar #menu-btn{margin-left:auto;flex-shrink:0}.topbar .brand-lockup{gap:9px}}
+
+/* User-selected blue: only the two Download buttons; original button geometry. */
+.hero .lead .cta .button.download-primary,#release .intro .button.download-primary,.hero .lead .cta .button.download-primary:visited,#release .intro .button.download-primary:visited{background:linear-gradient(180deg,#87d3ff,#4fa8ed);color:#132638!important;box-shadow:inset 0 1px #c5efff,0 3px #286bac,0 8px 29px #389be02e}
+.hero .lead .cta .button.download-primary:hover,#release .intro .button.download-primary:hover{background:#a4e0ff;color:#132638!important}
+.hero .lead .cta .button.download-primary:active,#release .intro .button.download-primary:active{background:#6bbcf3;color:#132638!important}
+/* The original full-width release button used white lettering. Keep it white on a deeper blue. */
+#release .intro .button.download-primary,#release .intro .button.download-primary:visited{color:#fff!important;background:linear-gradient(180deg,#2b6fb3,#195ca3);box-shadow:inset 0 1px #8ec6ef,0 3px #12487f,0 8px 29px #389be02e}
+#release .intro .button.download-primary:hover{color:#fff!important;background:#3276bd}
+#release .intro .button.download-primary:active{color:#fff!important;background:#2364aa}
+/* Hero CTA surfaces match exactly: white typography, no extra external coloured extrusion. */
+.hero .lead .cta .button,.hero .lead .cta .button:link,.hero .lead .cta .button:visited,.hero .lead .cta .button:hover,.hero .lead .cta .button:active{color:#fff!important}
+.hero .lead .cta .button.primary:not(.download-primary){background:linear-gradient(180deg,#bd502b,#ac411a);border:1px solid #d87b55;box-shadow:inset 0 1px #e79b75,inset 0 -2px #943514}
+.hero .lead .cta .button.primary:not(.download-primary):hover{background:#c15427}
+.hero .lead .cta .button.primary:not(.download-primary):active{background:#ac411a}
+.hero .lead .cta .button.download-primary,.hero .lead .cta .button.download-primary:visited{background:linear-gradient(180deg,#2b6fb3,#195ca3);border:1px solid #7bb8e5;box-shadow:inset 0 1px #a5d6f9,inset 0 -2px #12487f}
+.hero .lead .cta .button.download-primary:hover{background:#3276bd}
+.hero .lead .cta .button.download-primary:active{background:#2364aa}
+.hero .lead .cta .button svg{color:#fff}
+.hero .lead .cta .button.primary,.hero .lead .cta .button.primary:visited,.hero .lead .cta .button.primary:hover,.hero .lead .cta .button.primary:active,.hero .lead .cta .button.download-primary,.hero .lead .cta .button.download-primary:visited,.hero .lead .cta .button.download-primary:hover,.hero .lead .cta .button.download-primary:active{color:#fff!important}
+/* Avoid a transparent/black intermediate frame when a gradient changes to a solid
+   hover fill. Background changes are atomic for all interactive links/buttons;
+   existing border, color, movement, opacity, filter and shadow transitions remain. */
+button,a,[role="button"],input[type="button"],input[type="submit"]{transition-property:border-color,color,transform,opacity,filter,box-shadow!important}
+/* Owner's final palette: exact original orange, Emu title cyan/blue, white letters.
+   Keep the coloured hero surfaces the same 54px footprint, without an external extrusion. */
+.hero .lead .cta .button.primary:not(.download-primary){background:linear-gradient(180deg,#ff9b59,#ff7941);border:1px solid #ffcf95;box-shadow:inset 0 1px #ffcf95,inset 0 -2px #b44224;color:#fff!important}
+.hero .lead .cta .button.primary:not(.download-primary):hover{background:#ffad67;color:#fff!important}
+.hero .lead .cta .button.primary:not(.download-primary):active{background:#ff984f;color:#fff!important}
+.hero .lead .cta .button.download-primary,.hero .lead .cta .button.download-primary:visited{background:linear-gradient(180deg,#40ddff,#4795ff);border:1px solid #abffff;box-shadow:inset 0 1px #abffff,inset 0 -2px #306db6;color:#fff!important}
+.hero .lead .cta .button.download-primary:hover{background:#5dcbff;color:#fff!important}
+.hero .lead .cta .button.download-primary:active{background:#4795ff;color:#fff!important}
+#release .intro .button.download-primary,#release .intro .button.download-primary:visited{background:linear-gradient(180deg,#ff9b59,#ff7941);color:#fff!important;box-shadow:inset 0 1px #ffcf95,0 3px #b44224,0 8px 29px #ff62322e}
+#release .intro .button.download-primary:hover{background:#ffad67;color:#fff!important}
+#release .intro .button.download-primary:active{background:#ff984f;color:#fff!important}
+/* Final owner correction: coloured edges blend into each button, never a white outline. */
+.hero .lead .cta .button.primary:not(.download-primary){border-color:#e57942;box-shadow:inset 0 -1px #db7039}
+.hero .lead .cta .button.download-primary,.hero .lead .cta .button.download-primary:visited{border-color:#3aa4d5;box-shadow:inset 0 -1px #387cc6}
+#release .intro .button.download-primary,#release .intro .button.download-primary:visited{box-shadow:0 3px #b44224,0 8px 29px #ff62322e}

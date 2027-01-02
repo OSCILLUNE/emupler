@@ -36,7 +36,7 @@ function create(canvas,bird){
   });
   const y=utility?8:32;
   avatar(6,y-2,20);txt('EMU',33,y,sea,2);txt('PLER',69,y,white,2);
-  if(!utility)txt('0.2.0',124,y+4,muted);
+  if(!utility)txt('WEB DEMO',118,y+4,muted);
   txt(title,311,y+4,sea,1,'right');box(0,52,320,1,sea)
  }
  function foot(a,b){box(0,213,320,27,slate);box(0,213,320,1,sea);mid(a,216,white);mid(b,228,sea)}
@@ -153,9 +153,9 @@ function create(canvas,bird){
  const help=[
  ['NAVIGATION CONTROLS','DATA TURN   BROWSE','DATA PRESS  OPEN','B3          PREFERENCES','STOP        LEAVE LIBRARY','- / +       SWITCH SYSTEM','PAD BANK    NEXT PAGE'],
  ['GAME CONTROLS','PADS 9 10 11 14   MOVE','LIT BUTTONS      ACTION','B3 TWICE         EXIT','TAP TEMPO        WEB PAUSE','B1               WEB SAVE','FULL MAPS IN THE DEVICE MANUAL'],
- ['EMULATION INFO','14 SYSTEM LIBRARIES','ROW BADGES IDENTIFY FORMATS','WEB GAME USES THREE ART STYLES','NO ROMS ARE LOADED HERE'],
+ ['EMULATION INFO','SAMPLE LIBRARY NAVIGATION','ROW BADGES IDENTIFY FORMATS','WEB GAME USES THREE ART STYLES','NO ROMS ARE LOADED HERE'],
  ['PLAYER / STUDIO','DATA    SELECT OR PLAY','K1      SEEK','B2      VISUALIZER OR TRIM','STOP    STOP PLAYBACK','B3      RETURN TO LIST','WEB PREVIEW USES A SYNTH TONE'],
- ['ABOUT','EMUPLER 0.2.0.64','BY OSCILLUNE','EMULATOR INSIDE SAMPLER','WEB CONTROL DEMO','NOT DEVICE FIRMWARE']
+ ['ABOUT','EMUPLER WEB DEMO','BY OSCILLUNE','EMULATOR INSIDE SAMPLER','WEB CONTROL DEMO','NOT DEVICE FIRMWARE']
  ];
  function utility(s){
   if(s.screen==='off'){box(0,0,320,240,'#06070d');mid('PRESS DATA TO RESTART',117,muted);return}

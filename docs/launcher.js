@@ -74,6 +74,7 @@ function makeLauncher(sound=()=>{},motion=true){
  function quick(n){if(screen==='game'&&n===sys&&game.item===libraries[n][0])return;row=0;folder=null;start(libraries[n][0])}
  function act(action){
   const g=game;if(!g||g.paused||!action)return;
+  if(action.startsWith('RIGHT_ANALOG_'))return; // Controller guide highlights the mapped pads; web game does not emulate a second stick.
   const dir=action.replace('ANALOG_','');
   if(['LEFT','RIGHT','UP','DOWN'].includes(dir)){if(dir==='LEFT'||dir==='RIGHT')g.dir=dir==='LEFT'?-1:1;
     g.x=clamp(g.x+(dir==='LEFT'?-2:dir==='RIGHT'?2:0),25,295);g.y=clamp(g.y+(dir==='UP'?-2:dir==='DOWN'?2:0),144,220);return}

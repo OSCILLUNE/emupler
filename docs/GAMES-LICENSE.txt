@@ -1,0 +1,30 @@
+OSCILLUNE GAME IMAGE LICENSE
+
+Copyright (c) 2026 OSCILLUNE.
+Approved by OSCILLUNE on 2026-12-22 at 19:18:47 CET for the prior grant, and extended on 2026-12-22 at 22:16 CET to the exact NES 1.3 and Game Boy ROMs below. The prior grant remains in effect for the hashes in GAMES-LICENSE-HISTORY-067.txt.
+
+Anyone may download, play, copy and share the unmodified game images
+identified below, free of charge, either with EMUPLER or for use with it,
+provided that this license and the applicable notices are retained.
+
+All other rights are reserved by OSCILLUNE to the extent it holds them,
+including sale, modification, and separate use of the graphics, music or
+characters. This license does not grant rights to the games' source code
+or to separately distributed audiovisual assets. Third-party components
+retain their original licenses, including the SIL Open Font License for
+DotGothic16. This license does not grant rights that OSCILLUNE does not hold.
+
+The game images are provided AS IS, without warranties of any kind,
+to the extent permitted by applicable law.
+
+Scope: ArpeggiGator: The Swamp Sessions 1.3 (NES), SampleTERM: Hammer Repair
+(PlayStation CUE/BIN pair), Magaretto: Encore Journey 10–25 (SNES), Magaretto Pocket (Game Boy), and
+HIT SPEED 5.19 (PlayStation CHD). SHA-256 and exact package paths:
+
+cf23f9c88b8162e78193e86ced4cd32e546e06a288b3de8eb278e7535134093a  emupler/roms/nes/ArpeggiGator - The Swamp Sessions.nes
+9d0901546db7ef3c1e3bb9b5dfc7b1c8e270f24741d1f53f1af6f975e724280f  emupler/roms/psx/SampleTERM - Hammer Repair.cue
+7a43672ec42ccc42e322f4e1146b3a89c41a7bb4dd6fe2b7334a3aa10639c95a  emupler/roms/psx/SampleTERM - Hammer Repair.bin
+3c1b21da2456eb32d740eb333e5627095b61ea9b0863d78775af1b07a7cf5fc0  emupler/roms/snes/Magaretto.sfc
+c1706babaacfcab6a7e680f6033a1a24d2342c1e1e31ab83eca25f1ca576c46e  emupler/roms/psx/HIT SPEED.chd
+
+ad5ef4aa1f9821f032b952cfd80921b7da72ac950fc3fccca3962cdcee6875db  emupler/roms/gb/Magaretto Pocket.gb

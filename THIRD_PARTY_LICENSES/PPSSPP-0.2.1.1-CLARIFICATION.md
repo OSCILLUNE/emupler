@@ -1,0 +1,10 @@
+## 0.2.1 scope: restored PSP and replacement dialog font
+The current core is 5225c79a901149163aa3e12c49cc0075fe04a101e07507ab8004fc22e0241006 (PPSSPP 2.0.1). Prior core and companion identities quoted below apply to earlier versions only. Use the exact final matched source map and relink kit for this build; never use the older archive alone. The code attributions and scoped license notices remain in effect. The dialog font is the new independent OFL EMU Dialog 24, not the historical PPGe raster atlas or the proprietary font files. See PPGe-EMU-Dialog-24/FONT-NOTICES.txt, both upstream OFL texts and the Unifont original COPYING.
+
+Historical component notice follows; build labels, hashes and source locators refer to that snapshot only:
+
+# PSP notice supplement, EMUPLER 0.2.1.1 (private QA)
+
+Read this notice alongside the historical exact-binary companion locator `PSP-0.2.0.3-RELINK.txt` and existing `PSP-0.2.0.3-NOTICES.md`; the component bytes remain unchanged. The source archive includes Lua 5.4.7 with its complete Lua.org/PUC-Rio 1994–2024 permission notice at the end of `source/PPSSPP/ext/lua/lua.h`. That notice is reproduced in `PPSSPP-LUA.txt`. The companion records 32 Lua source-object recipes and corresponding link object members. Do not infer the exclusion of Lua from `RC_DISABLE_LUA` (an option recorded in recipes); the standalone Lua sources are present in the exact build materials. Preserve the Lua notice alongside the binary and in matching source.
+
+See `PPSSPP-LIBKIRK-PROVENANCE.md` and `PPSSPP-LIBKIRK-AES.txt` for exact libkirk authorship and per-file terms. The upstream owner's [clarification](https://github.com/hrydgard/ppsspp/issues/23697#issuecomment-8249229409) remains qualified; the underlying SHA1.c and amctrl.c authorship/licensing gap is a public-release HOLD pending exact-scope review. All previously supplied component-specific notices and full corresponding source remain required. Do not substitute another companion merely to obtain a different notice set, and do not claim new rights permissions from this supplemental documentation.

@@ -1,0 +1,8 @@
+Micro MSX2+ machine: Yoji Suzuki, micro-msx2p at 55503f726c8582cdfccaae2c1df3cc13bf64ee69, MIT.
+EMUPLER libretro adapter copyright (c) 2026 OSCILLUNE, MIT. See the accompanying notices.
+The separate C-BIOS 0.29a international MSX2+ main, logo and sub firmware are BSD-2.
+PSG/SCC only. No emu2413/OPLL implementation or presets, OEM firmware, game ROMs,
+mapper auto-detection, disk or tape support in this configuration.
+Launch with DATA. The MSX2/ subfolder under emupler/roms/msx/ selects Micro MSX2+;
+the flat directory and MSX1/ subfolder select Micro MSX1. No SHIFT override.
+See ../MSX-SOURCE-AND-NOTICES.md for the exact core and firmware source bindings.

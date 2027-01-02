@@ -1,0 +1,8 @@
+/**
+ * SUZUKI PLAN - AY-3-8910 Emulator
+ * -----------------------------------------------------------------------------
+ * The MIT License (MIT)
+ *
+ * Copyright (c) 2020 Yoji Suzuki.
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy

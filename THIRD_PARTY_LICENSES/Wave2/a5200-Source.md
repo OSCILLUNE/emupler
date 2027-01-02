@@ -1,0 +1,1 @@
+a5200 (Atari800-based GPL-2.0-or-later): upstream 40c6f2f1ad4a3145b328d5baaf010fae6c7e752b. Altirra 5200 replacement by Avery Lee: source and permission notice in emu/altirra_5200_os.c. No original Atari firmware is included. Matching source and build instructions must accompany any public binary distribution.

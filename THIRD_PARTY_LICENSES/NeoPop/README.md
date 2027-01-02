@@ -1,0 +1,7 @@
+# NeoPop: exact .60 paired source
+
+Core SHA-256: `be0aa3699222e8e9d6437fca08dcf32df394d43ef6fac25739944d81f6ad467e`. See the [source index](../EMUPLER-0.2.0-SOURCE-INDEX.md).
+
+The exact linked wrapper translation unit, `candidate/libretro.c`, carries the NeoPop credit and an explicit GPL-2.0-or-later notice. Its statement is reproduced in [NeoPop-wrapper-notice.txt](NeoPop-wrapper-notice.txt). Do not apply the separate libretro API header grant to this wrapper. The core retains existing GPL and independent font MIT notices.
+
+The exact linked audio objects contain Shay Green's Blip_Buffer and Stereo_Buffer. Preserve [Blip copyright and grant](Blip-Buffer-LGPL-2.1-or-later.txt), its [LGPL text](LGPL-2.1.txt), and [Stereo copyright and grant](Stereo-Buffer-GPL-2.0-or-later.txt) with the existing GPL text. The standalone kit includes the cross wrappers and the original editable MIT glyph inputs. Run `bash rebuild.sh` with Zig 0.17.1, LLVM 23.1.5 tools, GNU Make, Bash and Python 3 for a stock ELF. In a separate fresh extraction modify `candidate/mednafen/sound/Blip_Buffer.cpp` (and matching headers if required) and run `MODIFIED_SOURCE=1 bash rebuild.sh`. Output: `work/mednafen_ngp_libretro.so`. The previous independent one-object audio relink and the fresh detached stock build are separate checks. No external BIOS or games are included. The final recipient installation/source offer is pending.

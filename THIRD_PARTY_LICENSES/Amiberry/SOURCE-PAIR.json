@@ -1,0 +1,36 @@
+{
+  "schema": "local-component-pair-v2",
+  "status": "exact-source-pair-verified-public-release-pending-owner-START",
+  "component": "Amiberry 8.5.0 (CD32 CHD / no-Warp / native-only FPU)",
+  "runtime_member": "emupler/runtime/cores/amiberry_libretro.so",
+  "runtime_sha256": "02654476379ee03331437b78da9be263345c55c50c3141215b2d66acbc5fdb55",
+  "companion_filename": "emupler-0.2.0-corresponding-source.zip",
+  "companion_member": "sources/amiberry-source.tar.gz",
+  "nested_source_sha256": "e80eb0cab4cb84141cb65162d3de2fb002ebf0f1a8f2f99aaeef86abb6cd617d",
+  "nested_verified_prior_build_source_sha256": "29347facdd1aea63c3139aa03abe689842a25501fa79713f5844e11d48f90652",
+  "upstream_commit": "2a622d2674c4114d3600c4cda004c857d4878bdf",
+  "upstream_archive_sha256": "e4087fa66306eeab03ece1467ac04c51f9ee591f108a0d0fee22dbd6df8a8e15",
+  "unchanged_generated_table": {
+    "member": "amiberry/src/filesys_bootrom.cpp.in",
+    "sha256": "8303f8b9c730ba76eda156cfaca3309528298db7ab5635760fb3def6c9a90457"
+  },
+  "editable_upstream_members": {
+    "amiberry/src/filesys.asm": "8f2c77b3c1d10b96a59aa22c2b435437119edd24064b3c9c13f58a5441acb1d2",
+    "amiberry/src/filesys_helpers.asm": "f078e59e4ace683c5c89e24ac308900865a5fbaaf5c283f9a74eab2ad74babd5",
+    "amiberry/src/filesys.sh": "a6a49ffe17c27fb5fbb8db99f935f89188633bb1f6ce2888c58852156faa3eea"
+  },
+  "historical_sinc": {
+    "retained_runtime_table": "amiberry/src/sinctable.cpp.in",
+    "table_sha256": "b357a6bafa173758487569d4f3d666eb5c78a04bf48f1f7e1f2dec53a7e800bd",
+    "coefficient_count": 10240,
+    "standalone_generator": "amiberry/contrib/sinc-integral.py",
+    "standalone_generator_sha256": "ddeb667c915a7f805ed9fb5af8e6bfad8922e682ce701dbe3783b2ce6bb399e3",
+    "original_FS_UAE_COPYING": "notices/FS-UAE-sinc-COPYING-GPL-2.0.txt",
+    "original_COPYING_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "FS_UAE_commit": "fbc3872ff161379fe0bfe6788cb6a401216232cf",
+    "UADE_historical_source_commit": "7ffb907931bc8baea614d0990c951dce350f0b76",
+    "fresh_generation_executed": false
+  },
+  "public_download_url": null,
+  "evidence": "Exact pinned preferred source plus generator verified; retained upstream table and shipped ELF unchanged. The historic generator was not freshly run. Applicable component licenses govern; no new grant."
+}

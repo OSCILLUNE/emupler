@@ -1,0 +1,25 @@
+Exact stock link-map retained text sections from compiler_rt_zcu.o:
+.text..Lcompiler_rt.bcmp
+.text..Lcompiler_rt.cos.cos_f32
+.text..Lcompiler_rt.cos.cosf
+.text..Lcompiler_rt.exp.exp
+.text..Lcompiler_rt.exp.exp_f32
+.text..Lcompiler_rt.exp.expf
+.text..Lcompiler_rt.fastMemset
+.text..Lcompiler_rt.memcmp
+.text..Lcompiler_rt.memcpy.memcpyFast
+.text..Lcompiler_rt.memmove.memmoveFast
+.text..Lcompiler_rt.rem_pio2_large.rem_pio2_large
+.text..Lcompiler_rt.rem_pio2f.rem_pio2f
+.text..Lcompiler_rt.sin.sin_f32
+.text..Lcompiler_rt.sin.sinf
+.text..Lcompiler_rt.strlen
+.text..Lmath.ldexp.ldexp__func_41
+.text..Lmath.ldexp.ldexp__func_91
+
+Pinned corresponding source member SHA-256 checks:
+compiler_rt.zig	57a3da2b16cc8ca21420ae2321888d90470d0d2f0c6fb884f094f72f5a26d76d
+compiler_rt/sin.zig	f3e2acc67c2bf8f6a48cbfd41bdaf729f1133668be8f78cc9d138552307c6167
+compiler_rt/cos.zig	f626836ae2bf2ace132ef71a5db0b25038795f2612abc7de504c3d978f287a19
+compiler_rt/exp.zig	929ee51e01922d9fad39248a45fd6b4ca9accbaee1a8a493b7afbdea41325d73
+compiler_rt/rem_pio2_large.zig	30251d81ce0fd09130d359cd92f03ef2cbe1247ca6ead4a1b41b047745bdef0a

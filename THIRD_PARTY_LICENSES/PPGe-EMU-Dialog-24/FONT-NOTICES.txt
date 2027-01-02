@@ -1,0 +1,42 @@
+EMU Dialog 24 – dialog glyph atlas for EMUPLER / PPSSPP
+Modified bitmap font asset. Original fonts credited for attribution, not endorsement.
+
+Noto Sans Regular
+Copyright 2015–2021 Google LLC. All Rights Reserved. (font name table)
+Copyright 2018 The Noto Project Authors (github.com/googlei18n/noto-fonts)
+Redistribution terms: SIL Open Font License, version 1.1 (01-Noto-LICENSE.txt).
+Original binary: noto-fonts, commit ffebf8c1ee449e544955a7e813c54f9b73848eac,
+hinted/ttf/NotoSans/NotoSans-Regular.ttf.
+https://github.com/notofonts/noto-fonts/tree/ffebf8c1ee449e544955a7e813c54f9b73848eac
+
+GNU Unifont-JP, release 16.0.04
+Copyright © 1998-2025 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller,
+Johnnie Weaver, David Corbett, Nils Moskopp, Rebecca Bettencourt, Ho-Seok Ee, et al.
+Redistribution of the font glyphs here uses the SIL Open Font License, version 1.1.
+Jiskan16 constituents named in upstream COPYING are public domain. The font release
+also offers GPL-2.0-or-later with the GNU font embedding exception; the original
+source-package terms are preserved in 03-GNU-Unifont-original-COPYING.txt.
+The unaltered OFL text is in 02-GNU-Unifont-OFL-1.1.txt. The full credited
+upstream release and regional source credits are available at:
+https://unifoundry.com/pub/unifont/unifont-16.0.04/
+Font-build input: font-builds/unifont_jp-16.0.04.hex.gz.
+
+The modified/subset atlas is offered under the SIL Open Font License version 1.1.
+EMU Dialog 24 does not reuse Reserved Font Names of the original fonts. Preserve
+this notice and the three accompanying license/COPYING files when redistributing
+copies of the modified Font Software. The four new geometric marks are the
+project contribution to the OFL-licensed derivative. The engine-required file
+names ppge_atlas.zim and ppge_atlas.meta do not imply use of the historical atlas.
+Changes: freshly rasterized Noto/Unifont repertoire, independent metrics, packing,
+format conversion and four freshly drawn geometric control marks. No original PPSSPP
+atlas texture, proprietary font, game data or ROM is included in this replacement.
+The PPSSPP emulator code retains its separate upstream terms.
+
+Installed assets are emupler/runtime/psp/system/PPSSPP/ppge_atlas.zim and
+emupler/runtime/psp/system/PPSSPP/ppge_atlas.meta. Keep this notice and the three
+accompanying license/COPYING files under THIRD_PARTY_LICENSES/PPGe-EMU-Dialog-24/.
+The local source-review set regenerates the exact atlas from the editable
+recipe, inputs and notices under sources/ppge-atlas-clean-source/; this is not
+an assertion that a complete matching PSP source/relink offer is ready.
+
+Current EMUPLER 0.2.1 dialog asset hashes (ZIM = glyph atlas; META = metrics): ZIM 32c46349e79e0a610bc9f288c624be1a4141ff252344ea68c66ed65b5b480faa; META b5d17b5ac00ffed23ff9bf79d5e5bdeb36446fa4cfbf60c12e1cb4fb7e70449b.

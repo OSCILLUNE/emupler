@@ -1,0 +1,93 @@
+diff --git a/Makefile b/Makefile
+index 9702274..c402415 100644
+--- a/Makefile
++++ b/Makefile
+@@ -305,7 +305,7 @@ COREOBJS:=system.o genesis.o vdp.o io.o romdb.o hash.o xband.o realtec.o i2c.o n
+ 	sega_mapper.o multi_game.o megawifi.o $(NET) serialize.o $(TERMINAL) $(CONFIGOBJS) gst.o \
+ 	$(TRANSOBJS) $(AUDIOOBJS) saves.o jcart.o gen_player.o coleco.o pico_pcm.o ymz263b.o \
+ 	segacd.o lc8951.o cdimage.o chdimage.o $(BUNDLED_LIBCHDR) cdd_mcu.o cd_graphics.o cdd_fader.o sft_mapper.o mediaplayer.o \
+-	laseractive.o upd78k2_dis.o upd78k2.o osd_font.o pd0178.o radica.o 32x.o 32x_video.o sh2.o \
++	laseractive.o upd78k2_dis.o upd78k2.o pd0178.o radica.o 32x.o 32x_video.o sh2.o \
+ 	sh2_decode.o sh7095.o
+ 
+ ifdef NOZ80
+@@ -314,7 +314,7 @@ else
+ COREOBJS+= sms.o i8255.o korean_sms_multi.o $(Z80OBJS)
+ endif
+ 
+-MAINOBJS:=$(COREOBJS) blastem.o $(RENDEROBJS) zip.o  menu.o debug.o gdb_remote.o bindings.o oscilloscope.o
++MAINOBJS:=$(COREOBJS) osd_font.o blastem.o $(RENDEROBJS) zip.o  menu.o debug.o gdb_remote.o bindings.o oscilloscope.o
+ 
+ #vfs_file.o only in this list: it is the libretro build's file layer, and the
+ #standalone one keeps using stdio directly (see media_file.h).
+diff --git a/laseractive.c b/laseractive.c
+index 0003b92..2dee3ba 100644
+--- a/laseractive.c
++++ b/laseractive.c
+@@ -302,12 +302,16 @@ static void gamepad_up(system_header *system, uint8_t pad, uint8_t button)
+ #define ADJUST_BUFFER 12000000 // one second of cycles
+ #define MAX_NO_ADJUST (UINT32_MAX-ADJUST_BUFFER)
+ 
++#ifndef IS_LIB
+ extern unsigned short osd_font[];
++#endif
+ static void resume_laseractive(system_header *system)
+ {
+ 	
+ 	pixel_t bg_color = render_map_color(0, 0, 0);
++#ifndef IS_LIB
+ 	pixel_t osd_color = render_map_color(224, 224, 244);
++#endif
+ 	pixel_t led_on = render_map_color(0, 255, 0);
+ 	pixel_t led_standby = render_map_color(255, 0, 0);
+ 	pixel_t led_standby_on = render_map_color(255, 192, 0);
+@@ -382,6 +386,7 @@ static void resume_laseractive(system_header *system)
+ 				
+ 				line += pitch / sizeof(pixel_t);
+ 			}
++#ifndef IS_LIB
+ 			static const int hoff = (320 + 13 + 14 - 12 * 24) / 2;
+ 			static const int voff = (224 + 11 + 8 - 10 * 21) / 2;
+ 			for (int cy = 0; cy < 10; cy++)
+@@ -415,6 +420,7 @@ static void resume_laseractive(system_header *system)
+ 					}
+ 				}
+ 			}
++#endif
+ 			render_framebuffer_updated(FRAMEBUFFER_ODD, 320);
+ 			next_video += cycles_per_frame;
+ 		}
+diff --git a/libblastem.c b/libblastem.c
+index a2c761f..59e0d05 100644
+--- a/libblastem.c
++++ b/libblastem.c
+@@ -42,7 +42,6 @@ static const struct {
+ 	{ "32xcd",       SYSTEM_32XCD },
+ 	{ "pico",        SYSTEM_PICO },
+ 	{ "copera",      SYSTEM_COPERA },
+-	{ "laseractive", SYSTEM_LASERACTIVE },
+ 	{ "mediaplayer", SYSTEM_MEDIA_PLAYER }
+ };
+ #define NUM_SYSTEM_TYPE_OPTIONS (sizeof(system_type_options)/sizeof(*system_type_options))
+@@ -208,7 +207,7 @@ static const struct retro_core_option_value fm_dac_values[] = {
+ static const core_option core_options[] = {
+ 	{
+ 		"blastem_system_type", "System Type",
+-		"Which machine to emulate. Auto works out the system from the media, which is right for everything except a LaserActive disc and some Pico and Copera titles.",
++		"Which machine to emulate. Auto works out the system from the media, which is right for everything except some Pico and Copera titles.",
+ 		"system", NULL, system_type_values
+ 	},
+ 	{
+@@ -1461,6 +1460,12 @@ static bool load_game(const struct retro_game_info *game)
+ 	if (stype == SYSTEM_UNKNOWN) {
+ 		stype = detect_system_type(&media);
+ 	}
++	if (stype == SYSTEM_LASERACTIVE) {
++		warning("LaserActive is not supported by this build\n");
++		release_media();
++		fatal_recover_valid = 0;
++		return 0;
++	}
+ 	if (is_cartridge_system(stype) && media.size > MAX_CART_SIZE) {
+ 		warning("%u byte image was detected as a cartridge, refusing to load it\n", (unsigned)media.size);
+ 		release_media();

@@ -1,0 +1,65 @@
+File	Header markers (verification aid; full per-file text remains in preferred source)
+avhuff.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+avhuff.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+bitmap.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+bitmap.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+bitstream.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+cdrom.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+cdrom.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+chd.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+chd.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+chdcd.cpp	// license:BSD-3-Clause | // copyright-holders:R. Belmont
+chdcd.h	// license:BSD-3-Clause | // copyright-holders:R. Belmont
+chdcodec.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+chdcodec.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+corealloc.cpp	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+corealloc.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+corefile.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles, Vas Crabb
+corefile.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles, Vas Crabb
+corestr.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+corestr.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+coretmpl.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles, Vas Crabb
+delegate.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles,Couriersud,Miodrag Milanovic,Vas Crabb
+eigcc.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+eigccarm.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+eigccx86.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+eminline.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+flac.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+flac.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+flac_platform_internal.h	
+flac_platform_internal_host.h	
+flac_platform_internal_libretro.h	
+harddisk.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+hashing.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles, Vas Crabb
+hashing.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles, Vas Crabb
+huffman.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+huffman.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+ioprocs.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+md5.cpp	// license:Public Domain | // copyright-holders:Colin Plumb | * written by Colin Plumb in 1993, no copyright is claimed. | * This code is in the public domain; do with it what you wish. | * Still in the public domain.
+md5.h	// license:Public Domain | // copyright-holders:Colin Plumb | * written by Colin Plumb in 1993, no copyright is claimed. | * This code is in the public domain; do with it what you wish. | * Still in the public domain.
+osdcomm.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+osdcore.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+osdcore.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+osdfile.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+osdlib.h	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont
+osdsync.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+osdsync.h	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont
+palette.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+palette.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+path.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+posixdir.cpp	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont, Vas Crabb
+posixfile.cpp	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont, Vas Crabb
+posixfile.h	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont, Vas Crabb
+strconv.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+strconv.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+strformat.cpp	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+strformat.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+unicode.cpp	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+unicode.h	// license:BSD-3-Clause | // copyright-holders:Aaron Giles
+utf8proc.c	*  Copyright (c) 2014-2019 Steven G. Johnson, Jiahao Chen, Peter Colberg, Tony Kelman, Scott P. Jones, and other contributors. | *  Copyright (c) 2009 Public Software Group e. V., Berlin, Germany | *  Permission is hereby granted, free of charge, to any person obtaining a | *  the rights to use, copy, modify, merge, publish, distribute, sublicense, | *  The above copyright notice and this permission notice shall be included in | *  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER | *  Please notice the copyright statement in the file "utf8proc_data.c".
+utf8proc.h	* Copyright (c) 2014-2019 Steven G. Johnson, Jiahao Chen, Peter Colberg, Tony Kelman, Scott P. Jones, and other contributors. | * Copyright (c) 2009 Public Software Group e. V., Berlin, Germany | * Permission is hereby granted, free of charge, to any person obtaining a | * the rights to use, copy, modify, merge, publish, distribute, sublicense, | * The above copyright notice and this permission notice shall be included in | * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER | * utf8proc is a free/open-source (MIT/expat licensed) C library
+utf8proc_data.c	
+utilfwd.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+vecstream.cpp	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+vecstream.h	// license:BSD-3-Clause | // copyright-holders:Vas Crabb
+winfile.h	// license:BSD-3-Clause | // copyright-holders:Olivier Galibert, R. Belmont, Vas Crabb

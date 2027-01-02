@@ -1,0 +1,6 @@
+EMUPLER replacement font for Atari800
+SPDX-License-Identifier: GPL-2.0-or-later
+Original OSCILLUNE project ASCII glyphs (emupler_pixel_source.h), plus independently authored punctuation (emupler_font.i). The original rights holder has granted this additional license on 2 January 2027. The existing GPL-3.0-or-later permission remains unchanged. This applies only to original OSCILLUNE contributions, not upstream or third-party materials.
+
+Source: source/libretro/emupler_pixel_source.h and source/libretro/emupler_font.i in the matching Atari800 source kit, plus build-records/atari800-trim.patch. The rendered glyph data remains unchanged.
+GPL version 2 full text: COPYING-GPL-2.txt in this directory. The original GPLv3 license remains available as package-root LICENSE.

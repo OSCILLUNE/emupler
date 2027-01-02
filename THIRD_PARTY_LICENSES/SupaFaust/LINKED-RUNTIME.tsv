@@ -1,0 +1,6 @@
+archive	retained_output_map_members
+libc++.a	exception.o, functional.o, stdexcept.o, string.o
+libc++abi.a	abort_message.o, cxa_default_handlers.o, cxa_demangle.o, cxa_exception.o, cxa_exception_storage.o, cxa_handlers.o, cxa_personality.o, cxa_virtual.o, fallback_malloc.o, private_typeinfo.o, stdlib_exception.o, stdlib_new_delete.o, stdlib_stdexcept.o, stdlib_typeinfo.o
+libunwind.a	UnwindLevel1.o, UnwindRegistersRestore.o, UnwindRegistersSave.o, libunwind.o
+libcompiler_rt.a	None: archive argument only
+libc_nonshared.a	None: archive argument only

@@ -1,0 +1,4 @@
+Stella2023 statically incorporates the Atari TIA NTSC filter derived from
+nes_ntsc 0.2.2, copyright (C) 2006-2009 Shay Green. GNU LGPL-2.1 or later.
+See source/src/common/tv_filters/AtariNTSC.hxx and LGPL-2.1.txt.
+Preserve modification/relink/debug rights.

@@ -1,0 +1,8 @@
+
+/*
+*     xDMS  v1.3  -  Portable DMS archive unpacker  -  Public Domain
+*     Written by     Andre Rodrigues de la Rocha  <adlroc@usa.net>
+*
+*     Handles the processing of a single DMS archive
+*
+*/

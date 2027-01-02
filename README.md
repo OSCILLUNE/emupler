@@ -10,13 +10,13 @@
 
 `GAME LIBRARY` · `PLAYER` · `STUDIO` · `SD CARD`
 
-**0.2.0 · AKAI MPC Sample firmware 1.4.0.8 tested**
+**0.2.1 · AKAI MPC Sample · stock firmware 1.4.0.8**
 
 <a href="https://oscillune.github.io/emupler/"><img src="media/emupler-web.svg" alt="EMUPLER WEB" width="150" height="36" align="middle"></a>
 
-[User manual](MANUAL.md) · [Downloads](#downloads) · [Licenses and notices](LICENSES.md) · [0.2.0 release notes](RELEASE-NOTES-0.2.0.md)
+[User manual](MANUAL.md) · [Downloads](#downloads) · [Licenses and notices](LICENSES.md) · [0.2.1 release notes](RELEASE-NOTES-0.2.1.md)
 
-[What it does](#what-it-does) · [Installation](MANUAL.md#prepare-the-sd-card) · [Watch demos](#latest-videos) · [Write to OSCILLUNE](#write-to-oscillune)
+[What it does](#what-it-does) · [Installation](MANUAL.md#standalone-installation--empty-backed-up-card) · [Antonio](MANUAL.md#add-emupler-to-an-existing-antonio-atb-card) · [Watch demos](#latest-videos) · [Write to OSCILLUNE](#write-to-oscillune)
 
 <a href="https://ko-fi.com/oscillune"><img src="media/support-kofi.svg" alt="Support on Ko-fi" width="150" height="36"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/OSCILLUNE"><img src="media/support-github.svg" alt="GitHub Sponsors" width="176" height="36"></a>
 
@@ -36,19 +36,56 @@
 
 ## What it does
 
-Browse the systems listed in the [user manual](MANUAL.md) and launch your own authorized games, play local audio and video in Player, or record and trim supported game audio in Studio. The project is independent and unofficial.
+Turn the MPC Sample into a retro game library while keeping your sampler's stock software intact. Browse console and computer systems, launch your own authorized games, listen to music or watch video in **Player**, and record and trim supported game audio in **Studio**. EMUPLER runs from an SD card and is an independent, unofficial project.
 
-**Disc images:** PlayStation accepts CHD, supported multi-track CUE sheets referencing local BINARY data/audio tracks, and supported standalone single-track ISO, BIN or IMG. Sega CD accepts CHD, standard local CUE/BIN and 2048-byte-sector standalone ISO in the 0.2.0 release. On physical MPC Sample (build .67), the owner confirmed Crash Team Racing save/load. That check does not cover every disc layout. On physical MPC Sample (build .67), the owner confirmed Sega CD save/load on a tested title. Lords of Thunder stopped after the logo; Sega CD remains Depends. See the [disc and state notes](MANUAL.md#disks-and-save-states) for test scope.
+### What's new in 0.2.1
+
+| Feature | What's different |
+| --- | --- |
+| **PSP · SHOW LAB** | The experimental PlayStation Portable route is back. Choose FAST or NORMAL rendering, Frame Skip OFF/1/2/3 and audio buffer in Preferences. |
+| **Startup & BIOS** | Smoother startup progress, a reorganized BIOS screen, optional authorized C64 system ROMs with independent Open ROMs fallback, and clearer C64/PSP text scaling. |
+| **Game controls & saves** | Pressure-sensitive PSX right analog mapped to colored pads; a **SAVING / PLEASE WAIT** overlay above EMUPLER's own save-state menu. |
+| **Existing systems** | NES Royaltea palette; six scoped Mega Drive cartridge mappings; Gearsystem's restored compatibility table; corrected Atari800 core with the upstream PR170 patch. |
+| **Player & Studio** | Media in subfolders, external SRT subtitles, improved audio buffering while keeping visualizer animation quality. Studio still records and trims WAV on supported routes. |
+
+Browse the [complete manual](MANUAL.md) or see [release notes](RELEASE-NOTES-0.2.1.md) for all changes and known limits.
+
+### PlayStation Portable is experimental
+
+At Home, press **B1 · SHOW LAB** to reveal PSP. The starting profile is **FAST + Frame Skip 2 + NORMAL audio buffer**; it is not the best setting for every game. Frame Skip 3 sometimes improves audio, but it can introduce serious artifacts (Burnout Legends is one such case). Some games run well; others are slow, unstable or unplayable. If bright flashing is uncomfortable, stop using that title.
+
+**[PSP compatibility spreadsheet (XLSX)](docs/compatibility/psp-hardware.xlsx)** · [CSV](docs/compatibility/psp-hardware.csv) · [Settings and known issues](MANUAL.md#playstation-portable--experimental)
+
+The spreadsheet records earlier physical tests, not the performance of every game or validation of the replacement dialog atlas. Earlier physical flicker and the temporary Death Jr. stall are not guaranteed fixed. Separate VM testing verified the replacement OFL atlas for the tested localized text and save/load dialogs; physical display and audio performance remain unverified for that replacement.
+
+### Compatibility and component scope
+
+Atari XL/XE, Atari 5200, Atari 7800, PC Engine HuCard and CD, and SupaFaust SNES use a separate shared GPL-2.0-or-later legacy runner under the GPL version 2 option. The ordinary GPL-3.0-or-later runner excludes those five core pins and does not fall back to them. Each component retains its individual license and notices; see [Licenses and matching source](LICENSES.md). Old pre-correction XL/XE saves remain in their previous location; back up all saves before updating.
+
+Actual VM gameplay/control and save/load were verified for XL/XE, 5200, 7800, PCE HuCard and SNES. PCE CD requires an authorized System Card ROM; missing/undersized BIOS and invalid CUE rejection were verified, but positive CD playback on the new runner is not verified. See the [disc and state notes](MANUAL.md#disks-and-save-states) for supported formats and limitations.
 
 ## Before you start
 
-**Firmware compatibility:** Hardware testing for this release series used a stock MPC Sample running firmware **1.4.0.8**. Other firmware versions are unverified. A listed system or file format does not guarantee every title works. Before installing, back up the entire SD card and move the existing autorun out of the way; do not merge installations. Follow the [SD card setup and safe exit instructions](MANUAL.md#prepare-the-sd-card). Home and the game library show **0.2.0**; About shows the full build identifier. Use EMUPLER at your own risk. No commercial games or original console firmware are supplied.
+**Prepare the SD card:** Use an AKAI MPC Sample with stock firmware **1.4.0.8**. Other firmware versions and other MPC models are unverified. Back up the entire SD card, verify the backup, and do not merge installations. Verify the download, extract the ZIP on your computer, copy all extracted contents to an empty compatible card, and verify the copied manifest. See the [standalone installation](MANUAL.md#standalone-installation--empty-backed-up-card), [checksum instructions](MANUAL.md#verify-the-copied-files) and [rollback steps](MANUAL.md#if-the-launcher-does-not-start).
 
-**Shoulder buttons in play:** NOTE REPEAT is L and STOP is R on SNES, Game Boy Advance and Amiga CD32; on PlayStation these are L1 and R1. The owner confirmed L/R on physical MPC Sample in SNES and Game Boy Advance titles. The PSX and CD32 mappings are documented, not a new shoulder-button hardware test for those systems. Outside gameplay, follow the footer for STOP / Back. See the [complete game controls](MANUAL.md#shoulder-buttons-during-play).
+Already using **Antonio**? [Add EMUPLER to an existing Antonio card](MANUAL.md#add-emupler-to-an-existing-antonio-atb-card) instead. Keep Antonio's root autorun and executable untouched; EMUPLER has its own nested media directories. The Antonio setup was checked by local copy and selector entry, not by a physical boot of this build.
 
-For installation, controls and file types, start with the [user manual](MANUAL.md). See [downloads](#downloads) for availability and [licenses](LICENSES.md) for how to find the applicable notices and matching source material.
+**Test scope:** Home displays **0.2.1**; About displays **0.2.1.6**. An earlier installer with the identical runtime passed a clean-copy VM boot, with the original wrapper manually invoked because the automatic stock autorun prompt did not appear. Bundled SNES and NES gameplay, normal two-press B3 exit and return to stock passed. A short physical MPC test passed on 2 January 2027 on the preceding clean-installed archive using the identical runtime. The documentation-only successor passed clean host extraction, copy and checksum verification; its exact archive was not separately boot-tested. A listed system or format is not a guarantee that every title works.
+
+Use at your own risk. No commercial games or original console firmware are supplied.
 
 ## Screenshots
+
+**0.2.1 on the virtual MPC Sample LCD**
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="media/screenshots/07-home-021.png" alt="EMUPLER 0.2.1 Home showing B1 SHOW LAB and PlayStation selected" width="320"><br><sub>Home · B1 SHOW LAB</sub></td>
+<td align="center" width="50%"><img src="media/screenshots/07-about-021.png" alt="EMUPLER About showing internal build 0.2.1.6 and OSCILLUNE website" width="320"><br><sub>About · internal build 0.2.1.6</sub></td>
+</tr>
+</table>
+
+**Other interface and game previews** (illustrative captures from the preceding development/release series)
 
 <table>
 <tr>
@@ -63,24 +100,25 @@ For installation, controls and file types, start with the [user manual](MANUAL.m
 </tr>
 </table>
 
+
 ## Downloads
 
-**SD card space:** about 100 MB to download (104.1 MB ZIP), about 208 MB extracted with all five games; removing only HIT SPEED (59.3 MB) leaves about 148.2 MB. A 256 MB card is a theoretical installation minimum, not a tested supported size. Use 512 MB for older systems and saves; **1 GB+ recommended for CD-ROM games**, **64 GB+** for large disc-image and media collections.
+Use a separate SD card. The 0.2.1 installer is approximately **111 MB** compressed and **224 MB** extracted, including the five original games below. This is a package-size estimate, not a supported minimum card size. Allow extra space for game images, recordings and save states; 1 GB or more is a sensible starting point for disc-based games, and larger cards suit extensive libraries.
 
-The release contains five original games: ArpeggiGator: The Swamp Sessions 1.3 (NES), SampleTERM: Hammer Repair (PlayStation), Magaretto: Encore Journey 10–25 (Super Nintendo), Magaretto Pocket (monochrome Game Boy), and HIT SPEED 5.19 (PlayStation, CHD).
+The five bundled original games are *ArpeggiGator: The Swamp Sessions 1.3* (NES), *SampleTERM: Hammer Repair* (PlayStation, CUE/BIN), *Magaretto: Encore Journey 10–25* (SNES), *Magaretto Pocket* (Game Boy), and *HIT SPEED 5.19* (PlayStation, CHD). See [game-image terms](GAMES-LICENSE.txt).
 
-The download is internal build 0.2.0.69. See the [final .69 physical and VM checks](RELEASE-NOTES-0.2.0.md#release-build-02069). On a physical MPC Sample running stock firmware 1.4.0.8, the owner confirmed About 0.2.0.69, two-press B3 exit from SNES and Game Boy, HIT SPEED CHD save, reopen and load, and Shift+B3 return to stock. These focused checks do not certify every core, game or firmware version. The preceding build 0.2.0.68 fixed spurious B3 exit errors on affected cores and included the updated NES and new DMG homebrew. The owner accepted both games on physical MPC Sample and confirmed that the SNES B3 error no longer appeared. See the [0.2.0.68 QA scope](RELEASE-NOTES-0.2.0.md#private-build-02068-b3-exit-verification). The public label remains 0.2.0; About reports 0.2.0.69. The preceding .68 B3 and homebrew checks are historical.
+**[EMUPLER release page](https://github.com/OSCILLUNE/emupler/releases)** · [Read the download and verification guide](DOWNLOADS.md#verify-the-download-before-installing)
 
-**[Download EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip)** · [Release page](https://github.com/OSCILLUNE/emupler/releases/tag/v0.2.0)
+Obtain the matching EMUPLER 0.2.1 installer, corresponding-source package and SHA-256 checksums from the release page. Verify the downloaded files against the matching checksums before installation.
 
-| File | Size | Description |
+| File | Approx. size | Description |
 | --- | ---: | --- |
-| [emupler-0.2.0.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0.zip) | 104.1&nbsp;MB | SD card installation package |
-| [emupler-0.2.0-corresponding-source.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-corresponding-source.zip) | 75.3&nbsp;MB | Matching runtime source, notices and rebuild/relink instructions |
-| [emupler-0.2.0-game-notices.zip](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/emupler-0.2.0-game-notices.zip) | 7.7&nbsp;KB | Bundled game-image hashes and third-party notices |
-| [SHA256SUMS.txt](https://github.com/OSCILLUNE/emupler/releases/download/v0.2.0/SHA256SUMS.txt) | 286&nbsp;B | SHA-256 checksums for all three ZIPs |
+| `emupler-0.2.1.zip` | 111 MB | SD card installation package |
+| `emupler-0.2.1-corresponding-source.zip` | 185 MB | Matching runtime source, component notices and rebuild/relink instructions |
+| Game notices | Included | Exact game-image terms and checksums, in the installer and source companion |
+| `SHA256SUMS.txt` | — | Checksums for the exact published files |
 
-Download links work when v0.2.0 is published. Read [verification and SHA-256 checksums](DOWNLOADS.md#verify-the-download-before-installing) before installing.
+Read the [installation manual](MANUAL.md) before copying any file. The source companion is for rebuilding on a computer, not part of the SD card installation.
 
 ## Write to OSCILLUNE
 
@@ -109,7 +147,7 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="180" alt="Antonio"></a></td>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.1"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="180" alt="Antonio"></a></td>
 <td align="center" width="50%"><a href="https://oscillune.github.io/ArpeggiGator/"><img src="https://raw.githubusercontent.com/OSCILLUNE/ArpeggiGator/main/assets/readme-user-banner.webp" height="180" alt="ArpeggiGator"></a></td>
 </tr>
 <tr>
@@ -117,7 +155,7 @@ Download links work when v0.2.0 is published. Read [verification and SHA-256 che
 <td align="center">Nine musical engines for the AKAI MPC Sample, from arpeggios to generative melodies.</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0">Downloads ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.1">Downloads ↗</a></td>
 <td align="center"><a href="https://oscillune.github.io/ArpeggiGator/">Website ↗</a></td>
 </tr>
 <tr>

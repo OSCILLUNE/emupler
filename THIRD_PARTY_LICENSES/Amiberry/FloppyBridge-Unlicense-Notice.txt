@@ -1,0 +1,15 @@
+/* floppybridge_lib
+*
+* Copyright (C) 2021-2023 Robert Smith (@RobSmithDev)
+* https://amiga.robsmithdev.co.uk
+*
+* This class connects to the external FloppyBridge DLL library rather than
+* having all the code compiled in. That library is maintained at
+* https://amiga.robsmithdev.co.uk/winuae
+*
+* This is free and unencumbered released into the public domain
+* But please don't remove the above information
+*
+* For more details visit <http://unlicense.org>.
+*
+*/

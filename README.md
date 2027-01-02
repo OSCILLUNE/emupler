@@ -109,10 +109,6 @@ Obtain the matching EMUPLER 0.2.1 installer, corresponding-source package and SH
 
 Read the [installation manual](MANUAL.md) before copying any file. The source companion is for rebuilding on a computer, not part of the SD card installation.
 
-## Write to OSCILLUNE
-
-[Write to OSCILLUNE](https://github.com/OSCILLUNE/emupler/issues/new?title=Message%20for%20OSCILLUNE) on GitHub about EMUPLER. Your message is public after you submit it. Do not include private details, ROMs, BIOS files, or credentials.
-
 ## Also by OSCILLUNE
 
 <table>
@@ -152,3 +148,7 @@ Read the [installation manual](MANUAL.md) before copying any file. The source co
 <td align="center"><a href="https://github.com/OSCILLUNE/ArpeggiGator">GitHub ↗</a></td>
 </tr>
 </table>
+
+## Write to OSCILLUNE
+
+[Write to OSCILLUNE](https://github.com/OSCILLUNE/emupler/issues/new?title=Message%20for%20OSCILLUNE) on GitHub about EMUPLER. Your message is public after you submit it. Do not include private details, ROMs, BIOS files, or credentials.

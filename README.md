@@ -76,17 +76,6 @@ Use at your own risk. No commercial games or original console firmware are suppl
 
 ## Screenshots
 
-**0.2.1 on the virtual MPC Sample LCD**
-
-<table>
-<tr>
-<td align="center" width="50%"><img src="media/screenshots/07-home-021.png" alt="EMUPLER 0.2.1 Home showing B1 SHOW LAB and PlayStation selected" width="320"><br><sub>Home · B1 SHOW LAB</sub></td>
-<td align="center" width="50%"><img src="media/screenshots/07-about-021.png" alt="EMUPLER About showing internal build 0.2.1.6 and OSCILLUNE website" width="320"><br><sub>About · internal build 0.2.1.6</sub></td>
-</tr>
-</table>
-
-**Other interface and game previews** (illustrative captures from the preceding development/release series)
-
 <table>
 <tr>
 <td align="center" width="33%"><img src="media/screenshots/01-home.webp" alt="Home menu" width="320"><br><sub>Home menu</sub></td>
